@@ -1,0 +1,14 @@
+# Changelog
+
+Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
+
+## 2026-12-21
+
+### 15:20 ET
+
+- Add the review site at review.jao.life: a home page with search and category filter chips (Movies, TV, Books, Games, Music and Other), and a single review page at `review.html?slug=`.
+- Add `reviews.js` to hold the reviews, and `app.js` to build the review list, cards, ratings, dates, single review view and not-found message. The list starts empty and shows a "No reviews yet" note until the first review is added.
+- Add the shared footer, banner, tip card, theme switch, 404 page, web manifest and offline service worker (`review-page-v1`).
+- Add the Reviews page styles to `css.jao.life/kernel.css` in the `css` repo.
+- Add the review favicon, app icons and share card to the `media` repo at `media.jao.life/review/`.
+- Add a Reviews card to jao.life, list the site in the root README and sitemap, and cover it in the privacy policy.

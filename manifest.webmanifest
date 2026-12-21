@@ -1,0 +1,24 @@
+{
+  "name": "Reviews — jao.life",
+  "short_name": "Reviews",
+  "description": "Movie, TV, book, game and music reviews by John Ogletree. No cookies, no accounts, no tracking.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0d0c",
+  "theme_color": "#0b0d0c",
+  "icons": [
+    {
+      "src": "https://media.jao.life/review/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://media.jao.life/review/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
