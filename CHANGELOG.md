@@ -4,6 +4,12 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-21
 
+### 23:25 ET
+
+- Add the first review: the movie `Avengers: Doomsday`, rated 1.3 / 5, with the summary "How to Dismantle a Legacy in Real Time", section headings, bullet lists and a spoiler note at the top.
+- Let ratings have one decimal place. Show the summary under the review title, and show section headings and bullet lists in the review body.
+- Bump the review cache to `review-page-v2`.
+
 ### 15:20 ET
 
 - Add the review site at review.jao.life: a home page with search and category filter chips (Movies, TV, Books, Games, Music and Other), and a single review page at `review.html?slug=`.

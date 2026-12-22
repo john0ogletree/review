@@ -21,7 +21,7 @@
     var r = item || {};
     var kind = KIND[r.kind] ? r.kind : 'other';
     var rating = typeof r.rating === 'number' && isFinite(r.rating)
-      ? Math.max(0, Math.min(5, Math.round(r.rating)))
+      ? Math.round(Math.max(0, Math.min(5, r.rating)) * 10) / 10
       : null;
     var body = [];
     if (Array.isArray(r.body)) {
@@ -63,7 +63,25 @@
   }
 
   function stars(n) {
-    return '★★★★★'.slice(0, n) + '☆☆☆☆☆'.slice(0, 5 - n);
+    var whole = Math.max(0, Math.min(5, Math.round(n)));
+    return '★★★★★'.slice(0, whole) + '☆☆☆☆☆'.slice(0, 5 - whole);
+  }
+
+  function parseBody(parts) {
+    var blocks = [];
+    parts.forEach(function (part) {
+      if (part.indexOf('## ') === 0) {
+        blocks.push({ type: 'heading', text: part.slice(3).trim() });
+      } else if (part.indexOf('- ') === 0) {
+        var item = part.slice(2).trim();
+        var last = blocks[blocks.length - 1];
+        if (last && last.type === 'list') last.items.push(item);
+        else blocks.push({ type: 'list', items: [item] });
+      } else {
+        blocks.push({ type: 'paragraph', text: part });
+      }
+    });
+    return blocks;
   }
 
   function fillRating(el, rating) {
@@ -146,7 +164,9 @@
       review.summary,
       review.year,
       KIND[review.kind].label,
-      review.body.join(' ')
+      review.body.map(function (part) {
+        return part.replace(/^##\s+/, '').replace(/^-\s+/, '');
+      }).join(' ')
     ].join(' ').toLowerCase();
   }
 
@@ -275,6 +295,12 @@
     document.getElementById('reviewDate').textContent = review.date ? 'Reviewed ' + formatDate(review.date) : '';
     document.getElementById('reviewTitle').textContent = review.title;
 
+    var summaryLine = document.getElementById('reviewSummary');
+    if (summaryLine) {
+      summaryLine.textContent = review.summary;
+      summaryLine.hidden = !review.summary;
+    }
+
     var meta = document.getElementById('reviewMeta');
     var metaLine = metaText(review);
     meta.textContent = metaLine;
@@ -290,10 +316,24 @@
 
     var body = document.getElementById('reviewBody');
     while (body.firstChild) body.removeChild(body.firstChild);
-    review.body.forEach(function (text) {
-      var p = document.createElement('p');
-      p.textContent = text;
-      body.appendChild(p);
+    parseBody(review.body).forEach(function (block) {
+      if (block.type === 'heading') {
+        var heading = document.createElement('h2');
+        heading.textContent = block.text;
+        body.appendChild(heading);
+      } else if (block.type === 'list') {
+        var list = document.createElement('ul');
+        block.items.forEach(function (item) {
+          var li = document.createElement('li');
+          li.textContent = item;
+          list.appendChild(li);
+        });
+        body.appendChild(list);
+      } else {
+        var p = document.createElement('p');
+        p.textContent = block.text;
+        body.appendChild(p);
+      }
     });
 
     var linkRow = document.getElementById('reviewLink');
