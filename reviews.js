@@ -6,6 +6,7 @@
 // date:   YYYY-MM-DD (the day you post the review)
 // body:   a list of strings: paragraphs, headings that start with "## ",
 //         and bullet lines that start with "- "
+// cover:  optional cover art URL; must start with "https://media.jao.life/"
 // link:   optional page about the work; leave it out if there is none
 //
 // Example:
@@ -18,6 +19,7 @@
 //   date: "2026-12-21",
 //   rating: 4,
 //   summary: "One or two short lines for the card and the top of the review.",
+//   cover: "https://media.jao.life/review/covers/example.jpg",
 //   body: [
 //     "First paragraph.",
 //     "## A section heading",
@@ -36,6 +38,7 @@ window.JAO_REVIEWS = [
     date: "2026-12-21",
     rating: 1.3,
     summary: "How to Dismantle a Legacy in Real Time",
+    cover: "https://media.jao.life/review/covers/avengers-doomsday.jpg",
     body: [
       "Spoilers ahead for Avengers: Doomsday.",
       "If you ask me, Avengers: Doomsday isn’t just a misfire—it is a masterclass in how to systematically dismantle a cinematic legacy in real time. For nearly twenty years, Marvel Studios built one of the most cohesive, emotionally resonant sagas in modern pop culture. With this entry, Anthony and Joe Russo don’t just stumble; they actively strip away the weight, discipline, and earned emotion that once made the Avengers banner untouchable, reducing a generational phenomenon to hollow corporate nostalgia.",

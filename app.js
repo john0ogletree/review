@@ -16,6 +16,11 @@
     KIND[kind[0]] = { label: kind[1], one: kind[2] };
   });
 
+  function coverUrl(value) {
+    var url = String(value || '').trim();
+    return url.indexOf('https://media.jao.life/') === 0 ? url : '';
+  }
+
   var raw = Array.isArray(window.JAO_REVIEWS) ? window.JAO_REVIEWS : [];
   var reviews = raw.map(function (item) {
     var r = item || {};
@@ -38,6 +43,7 @@
       date: String(r.date || '').trim(),
       rating: rating,
       summary: String(r.summary || '').trim(),
+      cover: coverUrl(r.cover),
       body: body.map(function (part) { return part.trim(); }),
       link: String(r.link || '').trim()
     };
@@ -106,6 +112,21 @@
     var card = document.createElement('a');
     card.className = 'review-card';
     card.href = 'review.html?slug=' + encodeURIComponent(review.slug);
+
+    if (review.cover) {
+      var cover = document.createElement('img');
+      cover.className = 'review-card-cover';
+      cover.src = review.cover;
+      cover.alt = 'Cover art for ' + review.title;
+      cover.width = 1200;
+      cover.height = 675;
+      cover.loading = 'lazy';
+      cover.decoding = 'async';
+      cover.addEventListener('error', function () {
+        if (cover.parentNode) cover.parentNode.removeChild(cover);
+      });
+      card.appendChild(cover);
+    }
 
     var top = document.createElement('div');
     top.className = 'review-card-top';
@@ -312,6 +333,22 @@
       rating.hidden = false;
     } else {
       rating.hidden = true;
+    }
+
+    var coverRow = document.getElementById('reviewCover');
+    var coverImg = document.getElementById('reviewCoverImg');
+    if (coverRow && coverImg) {
+      if (review.cover) {
+        coverImg.src = review.cover;
+        coverImg.alt = 'Cover art for ' + review.title;
+        coverRow.hidden = false;
+        coverImg.addEventListener('error', function () {
+          coverRow.hidden = true;
+          coverImg.removeAttribute('src');
+        });
+      } else {
+        coverRow.hidden = true;
+      }
     }
 
     var body = document.getElementById('reviewBody');
