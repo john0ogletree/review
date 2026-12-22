@@ -19,18 +19,18 @@ Open `reviews.js` and add one object inside `window.JAO_REVIEWS = [ ... ];`. Use
 | `title` | Name of the film, show, book, game, album or other work. |
 | `year` | Year the work came out, such as `"2026"`. |
 | `creator` | Director, showrunner, author, studio or artist. |
-| `date` | The day you post the review, as `YYYY-MM-DD`. |
+| `date` | Optional day you post the review, as `YYYY-MM-DD`. Leave it out to hide the date. |
 | `rating` | A number from 0 to 5 (one decimal is fine), or `null` for no rating. |
 | `summary` | One or two short lines for the card, the top of the review and the search. |
 | `cover` | Optional cover art for the review. Must start with `https://media.jao.life/`. |
 | `body` | A list of strings: paragraphs, section headings that start with `## `, and bullet lines that start with `- `. |
 | `link` | Optional page about the work. Must start with `https://`. |
 
-The list is sorted by `date`, newest first. The filter chips and the search box find reviews by title, creator, summary, category, year and body text. A new review shows on the next visit; there is no build step.
+Reviews with a `date` are sorted newest first; reviews without a date come after them, sorted by title. The filter chips and the search box find reviews by title, creator, summary, category, year and body text. A new review shows on the next visit; there is no build step.
 
 ## Privacy and offline use
 
-The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. The footer has an About this site note, the updated date, a Share this page button, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `css.jao.life/site.js`. The banner comes from `banner.jao.life` and the tip dialog from `tip.jao.life`; the tip script loads only when you tap the tip card. A service worker keeps the pages, the review list, the page script, the shared stylesheet and the shared helper script for offline use in the cache `review-page-v3`. It also clears the banner's saved hide choice so the strip shows again on each visit. Change the cache name when a change must not stay in an old copy.
+The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. The footer has an About this site note, the updated date, a Share this page button, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `css.jao.life/site.js`. The banner comes from `banner.jao.life` and the tip dialog from `tip.jao.life`; the tip script loads only when you tap the tip card. A service worker keeps the pages, the review list, the page script, the shared stylesheet and the shared helper script for offline use in the cache `review-page-v5`. It also clears the banner's saved hide choice so the strip shows again on each visit. Change the cache name when a change must not stay in an old copy.
 
 The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `review/favicon.svg`, `review/icon-192.png`, `review/icon-512.png`, `review/apple-touch-icon.png` and `review/og.png`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white.
 
@@ -44,7 +44,7 @@ The page is one centred column up to 720 px wide. Cards and text scale with the 
 - `review.html` — the single review page, opened with `?slug=`.
 - `reviews.js` — the review data. Add reviews here.
 - `app.js` — builds the list, filters, single review view, tip dock and offline registration.
-- `sw.js` — keeps the pages, data and shared files for offline use. The cache is named `review-page-v3`; change that name when a change must not stay in an old copy.
+- `sw.js` — keeps the pages, data and shared files for offline use. The cache is named `review-page-v5`; change that name when a change must not stay in an old copy.
 - `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the subdomain name for GitHub Pages.
