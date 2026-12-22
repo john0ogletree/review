@@ -4,6 +4,11 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-22
 
+### 01:12 ET
+
+- Point the Updates links in the footers of `index.html`, `review.html` and `404.html` at `updates.jao.life`.
+- Bump the review cache to `review-page-v6`.
+
 ### 00:22 ET
 
 - Remove the `date` field from the Avengers: Doomsday review, so the card and the review page no longer show a date.
