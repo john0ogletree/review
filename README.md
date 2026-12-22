@@ -6,7 +6,7 @@ My reviews of movies, TV, books, games and music at [review.jao.life](https://re
 
 The site is plain static files: `index.html` (the review list), `review.html` (one review), `reviews.js` (the review data), `app.js` (the page logic), `sw.js`, `manifest.webmanifest` and `404.html`. Its styles come from the shared stylesheet at [css.jao.life](https://css.jao.life), with the Reviews page rules (`.page-review`) in `kernel.css`. There is no build step, no framework and no `package.json`.
 
-The home page shows a header, a search box, filter chips for the categories that have reviews, a count, and a card for each review. Each card opens `review.html?slug=<slug>`, which shows the full review. A review with a cover image shows it on its card and at the top of the review. Until a review is added, the page shows a short "No reviews yet" note and a "How I review" box.
+The home page shows a header, a search box, filter chips for the categories that have reviews, a count, and a card for each review. Each card opens `review.html?slug=<slug>`, which shows the full review. A review with a cover image shows it on its card and at the top of the review. Until a review is added, the page shows a short "No reviews yet" note.
 
 ## Add a review
 

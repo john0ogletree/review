@@ -4,6 +4,11 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-21
 
+### 23:58 ET
+
+- Remove the "How I review" box from the home page.
+- Bump the review cache to `review-page-v4`.
+
 ### 23:45 ET
 
 - Add cover image support: a review can set `cover` to a URL on `media.jao.life`. The card and the top of the review show it in a 16:9 frame.
