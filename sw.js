@@ -2,7 +2,7 @@
 // so the site opens with no network. The network answers first when there is
 // one, and a changed file shows on the next visit.
 
-const CACHE = 'review-page-v7';
+const CACHE = 'review-page-v8';
 const CSS = 'https://css.jao.life/kernel.css';
 const SITE = 'https://css.jao.life/site.js';
 const FILES = ['./', './index.html', './review.html', './reviews.js', './app.js'];

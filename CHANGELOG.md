@@ -4,6 +4,11 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-23
 
+### 20:00 ET
+
+- Add cover art for the Frasier review at `https://media.jao.life/review/covers/frasier.jpg`.
+- Bump the cache to `review-page-v8`.
+
 ### 19:55 ET
 
 - Add a TV review of Frasier (1993–2004), rated 4.8 / 5, with the summary "The Golden Standard of the Sophisticated Farce".
