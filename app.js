@@ -17,8 +17,7 @@
   });
 
   var SORTS = [
-    ['newest', 'Newest'],
-    ['oldest', 'Oldest'],
+    ['title', 'Title A–Z'],
     ['highest', 'Highest rated'],
     ['lowest', 'Lowest rated']
   ];
@@ -61,7 +60,6 @@
       title: String(r.title || '').trim(),
       year: String(r.year || '').trim(),
       creator: String(r.creator || '').trim(),
-      date: String(r.date || '').trim(),
       rating: rating,
       summary: String(r.summary || '').trim(),
       cover: coverUrl(r.cover),
@@ -75,34 +73,8 @@
   });
 
   reviews.sort(function (a, b) {
-    if (a.date === b.date) return a.title.localeCompare(b.title);
-    if (!a.date) return 1;
-    if (!b.date) return -1;
-    return a.date < b.date ? 1 : -1;
+    return a.title.localeCompare(b.title);
   });
-
-  function formatDate(iso) {
-    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
-    if (!m) return iso;
-    var d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])));
-    return d.toLocaleDateString('en-US', {
-      month: 'long',
-      day: 'numeric',
-      year: 'numeric',
-      timeZone: 'UTC'
-    });
-  }
-
-  function monthLabel(iso) {
-    var m = /^(\d{4})-(\d{2})/.exec(iso || '');
-    if (!m) return '';
-    var d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, 1));
-    return d.toLocaleDateString('en-US', {
-      month: 'long',
-      year: 'numeric',
-      timeZone: 'UTC'
-    });
-  }
 
   function stars(n) {
     var whole = Math.max(0, Math.min(5, Math.round(n)));
@@ -193,12 +165,6 @@
     badge.className = 'review-badge';
     badge.textContent = KIND[review.kind].one;
     top.appendChild(badge);
-    if (review.date) {
-      var date = document.createElement('span');
-      date.className = 'review-date';
-      date.textContent = formatDate(review.date);
-      top.appendChild(date);
-    }
     link.appendChild(top);
 
     var title = document.createElement('h2');
@@ -276,11 +242,7 @@
         }
         return a.title.localeCompare(b.title);
       }
-      if (a.date === b.date) return a.title.localeCompare(b.title);
-      if (!a.date) return 1;
-      if (!b.date) return -1;
-      var dir = a.date < b.date ? 1 : -1;
-      return mode === 'oldest' ? -dir : dir;
+      return a.title.localeCompare(b.title);
     });
     return out;
   }
@@ -293,7 +255,6 @@
     var ratingBox = document.getElementById('reviewRatingFilter');
     var list = document.getElementById('reviewList');
     var count = document.getElementById('reviewCount');
-    var years = document.getElementById('reviewYears');
     var empty = document.getElementById('reviewEmpty');
     var emptyTitle = document.getElementById('reviewEmptyTitle');
     var emptyText = document.getElementById('reviewEmptyText');
@@ -303,7 +264,6 @@
     if (!reviews.length) {
       tools.hidden = true;
       count.hidden = true;
-      if (years) years.hidden = true;
       list.hidden = true;
       empty.hidden = false;
       emptyTitle.textContent = 'No reviews yet';
@@ -316,7 +276,7 @@
     empty.hidden = true;
     search.setAttribute('aria-keyshortcuts', '/');
 
-    var state = { kind: 'all', query: '', sort: 'newest', minRating: 0 };
+    var state = { kind: 'all', query: '', sort: 'title', minRating: 0 };
     var used = KINDS.filter(function (kind) {
       return reviews.some(function (review) { return review.kind === kind[0]; });
     });
@@ -356,24 +316,6 @@
       apply();
     });
 
-    if (years) {
-      var counts = {};
-      reviews.forEach(function (review) {
-        if (!review.date) return;
-        var y = review.date.slice(0, 4);
-        counts[y] = (counts[y] || 0) + 1;
-      });
-      var keys = Object.keys(counts).sort().reverse();
-      if (keys.length) {
-        years.textContent = keys.map(function (y) {
-          return 'In ' + y + ': ' + counts[y] + (counts[y] === 1 ? ' review' : ' reviews');
-        }).join('. ') + '.';
-        years.hidden = false;
-      } else {
-        years.hidden = true;
-      }
-    }
-
     function markPressed(box) {
       var chips = box.querySelectorAll('.filter-chip');
       Array.prototype.forEach.call(chips, function (chip) {
@@ -397,19 +339,7 @@
 
       while (list.firstChild) list.removeChild(list.firstChild);
 
-      var dated = shown.some(function (review) { return !!review.date; });
-      var lastKey = null;
       shown.forEach(function (review) {
-        if (dated) {
-          var key = review.date ? review.date.slice(0, 7) : '';
-          if (key !== lastKey) {
-            var heading = document.createElement('h2');
-            heading.className = 'review-month';
-            heading.textContent = key ? monthLabel(key) : 'No date';
-            list.appendChild(heading);
-            lastKey = key;
-          }
-        }
         list.appendChild(makeCard(review));
       });
 
@@ -529,7 +459,6 @@
     if (review.rating !== null) {
       data.reviewRating = { '@type': 'Rating', ratingValue: review.rating, bestRating: 5, worstRating: 0 };
     }
-    if (review.date) data.datePublished = review.date;
     var old = document.getElementById('reviewJsonLd');
     if (old && old.parentNode) old.parentNode.removeChild(old);
     var script = document.createElement('script');
@@ -989,7 +918,6 @@
     }
 
     document.getElementById('reviewKind').textContent = KIND[review.kind].one;
-    document.getElementById('reviewDate').textContent = review.date ? 'Reviewed ' + formatDate(review.date) : '';
     document.getElementById('reviewTitle').textContent = review.title;
 
     var readTime = document.getElementById('reviewReadTime');

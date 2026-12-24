@@ -3,7 +3,6 @@
 //
 // kind:   movie, tv, book, game, music or other
 // rating: a number from 0 to 5 (one decimal is fine), or null for no rating
-// date:   optional YYYY-MM-DD (the day you post the review; leave it out to hide the date)
 // body:   a list of strings: paragraphs, headings that start with "## ",
 //         and bullet lines that start with "- "
 // cover:   optional cover art URL; must start with "https://media.jao.life/"
@@ -21,7 +20,6 @@
 //   title: "The Film Title",
 //   year: "2026",
 //   creator: "Director Name",
-//   date: "2026-12-21",
 //   rating: 4,
 //   summary: "One or two short lines for the card and the top of the review.",
 //   cover: "https://media.jao.life/review/covers/example.jpg",
