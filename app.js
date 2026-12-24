@@ -492,7 +492,7 @@
       section.className = 'review-best-group';
       var heading = document.createElement('h2');
       heading.className = 'review-month';
-      heading.textContent = group.kind.label;
+      heading.textContent = KIND[group.kind[0]].label;
       section.appendChild(heading);
       var grid = document.createElement('div');
       grid.className = 'review-list';

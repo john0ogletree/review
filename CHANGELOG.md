@@ -4,6 +4,11 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-23
 
+### 21:45 ET
+
+- Fix the kind headings on the Best of page, so Movies and TV show above their top review.
+- Bump the cache to `review-page-v14`.
+
 ### 21:40 ET
 
 - Add Small, Medium and Large text size buttons to the footer on every page, saved in this browser only under `jao-review-text`.
