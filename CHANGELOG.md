@@ -2,6 +2,13 @@
 
 Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-23
+
+### 19:55 ET
+
+- Add a TV review of Frasier (1993–2004), rated 4.8 / 5, with the summary "The Golden Standard of the Sophisticated Farce".
+- Update the Updated date to December 23, 2026 and bump the cache to `review-page-v7`.
+
 ## 2026-12-22
 
 ### 01:12 ET

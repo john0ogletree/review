@@ -67,5 +67,37 @@ window.JAO_REVIEWS = [
       "## The Verdict",
       "It takes a special kind of creative hubris to look at one of the greatest modern movie legacies and trade its hard-won soul for pre-packaged hype and short-term fan service. Desperation wafts off Marvel's latest event in thick, pungent waves. At least the movie occasionally has the nerve to joke about its own shortcomings—even as Avengers: Doomsday fails to live up to the Avengers name and actively diminishes the chapters that made that name mean something in the first place. If you walk out wondering when the real story starts: enjoy waiting a year for payoff."
     ]
+  },
+  {
+    slug: "frasier-1993-2004",
+    kind: "tv",
+    title: "Frasier",
+    year: "1993–2004",
+    creator: "David Angell, Peter Casey and David Lee",
+    rating: 4.8,
+    summary: "The Golden Standard of the Sophisticated Farce",
+    body: [
+      "If you ask me, the original 1993–2004 run of Frasier is not merely one of the most successful spin-offs in television history—it is a masterclass in how to build, maintain, and elevate an 11-season comedy legacy without losing its soul. For over a decade and across 264 episodes on NBC, creators David Angell, Peter Casey, and David Lee took a pompous supporting barfly from Cheers and transformed him into the epicenter of American sitcom perfection. While most television shows collapse under the weight of their own longevity, the original Frasier remained a dizzyingly sharp, emotionally grounded, and relentlessly witty exploration of human insecurity, family friction, and intellectual vanity.",
+      "From where I’m sitting, this 1993–2004 run remains the pinnacle of multi-cam network television—a masterwork of theatrical farce disguised as a Seattle radio psychiatrist's midlife crisis. Even when the series occasionally dragged during its mid-to-late years (especially around the transition into the post-Niles-and-Daphne courtship era), its baseline of writing, performance, and clockwork comedic timing was untouchable. It proved that television could be unapologetically erudite and endlessly accessible all at once, blending highbrow cultural snobbery with lowbrow slapstick in a way that hasn’t been replicated since.",
+      "## A Masterclass in Farce and Ensemble Chemistry",
+      "The bedrock of the original series' greatness was its insistence that comedy should move like a Swiss watch while breathing like a genuine human drama:",
+      "- The Crane Brothers dynamic: The lightning-in-a-bottle pairing of Kelsey Grammer’s Frasier and David Hyde Pierce’s Niles was the show's greatest engine. Their competitive snobbery, shared eccentricities, and desperate desire for high-society validation masked a deep, touching fraternal devotion that anchored even the most ridiculous storylines.",
+      "- Martin Crane as the anchor: John Mahoney’s blue-collar, beer-drinking, retired detective served as the perfect, essential counterweight to his pompous sons. Without Martin (and his battered recliner), the Crane boys would have been insufferable; with him, their pretensions became affectionate tragicomedy, reminding the audience that wisdom often wears flannel rather than Armani.",
+      "- Daphne and Roz as necessary disruptors: Jane Leeves' quirky, psychic-tinged eccentricity as Daphne Moon and Peri Gilpin’s earthy, independent, wisecracking Roz Doyle prevented the series from becoming a boy's club. Roz, in particular, was the ultimate reality check for Frasier's romantic self-sabotage, while Daphne provided the emotional heart that tied the apartment together.",
+      "- The anatomy of the perfect farce: Episodes like \"The Ski Lodge,\" \"Ham Radio,\" \"The Innkeepers,\" and \"An Affair to Forget\" are masterclasses in classical French farce adapted for 1990s television—intricate, multi-door misunderstandings executed with Olympic-level physical and verbal precision.",
+      "## Writing, Heart, and the Cost of Longevity",
+      "What separated the original run from its contemporaries was its willingness to let its characters hurt, fail, and genuinely grow over eleven seasons:",
+      "- Earned emotional weight: For all the sherry, opera tickets, and wine club disputes, the show never hesitated to touch real grief, aging, and loneliness. Martin adjusting to physical vulnerability, Niles’ agonizing years of unrequited love, Frasier's recurring dread of being alone, and Roz balancing single motherhood gave the laughter genuine stakes.",
+      "- The Niles and Daphne payoff: Very few shows successfully resolve a seven-year \"will-they-won't-they\" arc without destroying the tension, yet \"Something Borrowed, Someone Blue\" managed to stick the landing with high romantic stakes and devastating emotional consequences for Donny and Mel.",
+      "- The late-season slump and recovery: While seasons 8 through 10 showed clear signs of creative fatigue after the departure of key writers (resulting in awkward arcs like Gertrude Moon's prolonged stay, Julia Wilcox, and Daphne's weight-gain subplot), season 11 brought back enough spark to guide the show home.",
+      "- \"Goodnight, Seattle\": The 2004 series finale didn't resort to cheap gimmicks or unearned reset buttons; it chose bittersweet, mature progression, with Frasier finally leaving his comfortable cocoon to pursue a new chapter, honoring the show’s underlying philosophy that life requires taking risks.",
+      "## The Architecture of Sound, Set, and Timing",
+      "Technically and aesthetically, the original Frasier understood the intimacy and power of theatrical comedy:",
+      "- The iconic Seattle penthouse: Apartment 1901 was practically a character in itself—the Coco Chanel replica sofa, the Eames chair, the view of the Space Needle, and Martin's duct-taped recliner. The physical layout allowed for seamless theatrical staging, door-slamming choreography, and subtle background gags.",
+      "- The radio booth and closing theme: The ambient hum of KACL 780, the celebrity callers, and Bruce Miller and Darryl Phinnessee’s \"Tossed Salads and Scrambled Eggs\" closing theme—sung by Kelsey Grammer—gave the show an unmistakable, cozy, late-night atmosphere.",
+      "- Verbal dexterity and timing: The scripts demanded vocabulary, classical music knowledge, and rhythmic precision that put immense trust in the audience, avoiding the dumbing-down common to network television.",
+      "## The Verdict",
+      "It takes an extraordinary degree of writing discipline and performance chemistry to keep an intellectual comedy fresh for eleven years, but the original Frasier made it look effortless. While lesser sitcoms age into dated relics, the Crane family's neuroses, heart, and high-wire farces remain timeless, poignant, and endlessly rewatchable. If you want to know how to sustain a legacy rather than dismantle one, this 1993–2004 run is the master blueprint."
+    ]
   }
 ];
