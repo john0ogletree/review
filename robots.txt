@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://review.jao.life/sitemap.xml

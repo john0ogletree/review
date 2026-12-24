@@ -2,6 +2,15 @@
 
 Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-24
+
+### 00:29 ET
+
+- Add a static page for each review at `r/frasier-1993-2004/` and `r/avengers-doomsday-2026/`, with the review title, summary, cover picture and Review data in the HTML, so a shared review link shows the review card. List and share links now use these pages, and `review.html?slug=` still works. Add the pages to the offline cache and bump it to `review-page-v16`.
+- Add `sitemap.xml` and `robots.txt`. Give each review feed item a link to its page and a `pubDate`.
+- Show part scores with one decimal place, so `1.0` reads "1.0 / 5".
+- Update the Updated date to December 24, 2026.
+
 ## 2026-12-23
 
 ### 22:25 ET

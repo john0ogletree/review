@@ -144,8 +144,11 @@
     return [review.year, review.creator].filter(Boolean).join(' · ');
   }
 
+  var PAGE_SLUGS = Array.isArray(window.JAO_REVIEW_PAGES) ? window.JAO_REVIEW_PAGES : [];
+
   function reviewHref(review) {
-    return 'review.html?slug=' + encodeURIComponent(review.slug);
+    if (PAGE_SLUGS.indexOf(review.slug) !== -1) return '/r/' + encodeURIComponent(review.slug) + '/';
+    return '/review.html?slug=' + encodeURIComponent(review.slug);
   }
 
   function reviewCanonical(review) {
@@ -957,7 +960,7 @@
       marks.textContent = stars(score.value);
       var num = document.createElement('span');
       num.className = 'review-score-num';
-      num.textContent = score.value + ' / 5';
+      num.textContent = score.value.toFixed(1) + ' / 5';
       item.appendChild(name);
       item.appendChild(marks);
       item.appendChild(num);
@@ -975,6 +978,7 @@
     try {
       slug = (new URLSearchParams(window.location.search).get('slug') || '').trim();
     } catch (error) {}
+    if (!slug) slug = (document.body.getAttribute('data-review-slug') || '').trim();
     var review = reviews.filter(function (item) { return item.slug === slug; })[0];
 
     if (!review) {
@@ -1177,7 +1181,7 @@
 
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('./sw.js').catch(function () {});
+      navigator.serviceWorker.register('/sw.js').catch(function () {});
     });
   }
 })();

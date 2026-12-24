@@ -10,6 +10,9 @@
 // link:    optional page about the work; leave it out if there is none
 // spoiler: optional true to hide the body behind a Show review button
 // scores:  optional list of part scores, each { name: "Story", value: 4.5 }
+// page:    to give a review its own link preview, copy review.html to
+//          r/<slug>/index.html with the review's title, summary and cover in
+//          the head, and add the slug to JAO_REVIEW_PAGES below
 //
 // Example:
 // {
@@ -30,6 +33,9 @@
 //   ],
 //   link: "https://example.com/"
 // }
+// Slugs that have their own static page at r/<slug>/index.html for the link
+// preview. Other reviews use review.html?slug=<slug>.
+window.JAO_REVIEW_PAGES = ['avengers-doomsday-2026', 'frasier-1993-2004'];
 window.JAO_REVIEWS = [
   {
     slug: "avengers-doomsday-2026",
