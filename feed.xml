@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Reviews — jao.life</title>
+    <link>https://review.jao.life/</link>
+    <description>Movie, TV, book, game and music reviews by John Ogletree.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 23 Dec 2026 21:40:00 -0500</lastBuildDate>
+    <item>
+      <title>Frasier — TV review</title>
+      <link>https://review.jao.life/review.html?slug=frasier-1993-2004</link>
+      <guid isPermaLink="true">https://review.jao.life/review.html?slug=frasier-1993-2004</guid>
+      <description>Rated 4.8 / 5. The Golden Standard of the Sophisticated Farce</description>
+    </item>
+    <item>
+      <title>Avengers: Doomsday — Movie review</title>
+      <link>https://review.jao.life/review.html?slug=avengers-doomsday-2026</link>
+      <guid isPermaLink="true">https://review.jao.life/review.html?slug=avengers-doomsday-2026</guid>
+      <description>Rated 1.3 / 5. How to Dismantle a Legacy in Real Time</description>
+    </item>
+  </channel>
+</rss>

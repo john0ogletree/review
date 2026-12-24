@@ -4,6 +4,18 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-23
 
+### 21:40 ET
+
+- Add Small, Medium and Large text size buttons to the footer on every page, saved in this browser only under `jao-review-text`.
+- Add a reading time beside the date, a thin reading progress bar at the top, previous and next review links, up to three related reviews of the same kind, and a spoiler fold when a review sets `spoiler: true`.
+- Add sort chips (Newest, Oldest, Highest rated, Lowest rated), a 4 stars and up filter, a `/` key chip in the search box, a Clear search button, a reviews-by-year line and month headings in the list.
+- Add Copy review and Share image buttons at the end of each review. Share image draws a 9:16 review card and shares it as a file where the phone allows it, or saves a PNG file where it does not.
+- Add a Share button on each review card, and outline the part of the review that Listen to review is reading aloud where the browser reports word positions.
+- Add the Best of page at `best.html` and the RSS feed at `feed.xml`, with links from the pages and the feed link in the page heads.
+- Add an optional `scores` field for a Score by part table, and a Review block of structured data on each review page.
+- Add print styles for the review pages.
+- Bump the cache to `review-page-v13`.
+
 ### 21:25 ET
 
 - Add a Listen to review button beside the title, in the same row as the Share this review button. It reads the title, summary, details and body aloud with the browser's built-in speech voice, changes to Stop listening while it speaks, and stops when the page is left. It stays hidden on a browser with no speech.

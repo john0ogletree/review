@@ -5,6 +5,7 @@
   <title>Reviews — jao.life</title>
   <meta name="description" content="Movie, TV, book, game and music reviews by John Ogletree. What I watched, played and read, and what I thought.">
   <link rel="canonical" href="https://review.jao.life/">
+  <link rel="alternate" type="application/rss+xml" title="Reviews — jao.life" href="https://review.jao.life/feed.xml">
   <!-- A link shared to Bluesky, X or a chat now shows a card with a picture -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="review.jao.life">
@@ -52,16 +53,21 @@
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
         <input type="search" id="reviewSearch" class="review-search-input" placeholder="Search reviews..." aria-label="Search reviews" aria-keyshortcuts="/" autocomplete="off">
+        <span class="review-search-key" aria-hidden="true">/</span>
       </div>
       <div class="filter-row review-filters" id="reviewFilters" role="group" aria-label="Filter reviews"></div>
+      <div class="filter-row review-filters" id="reviewSort" role="group" aria-label="Sort reviews"></div>
+      <div class="filter-row review-filters" id="reviewRatingFilter" role="group" aria-label="Filter by rating"></div>
     </section>
 
     <p class="review-count" id="reviewCount" role="status" aria-live="polite" hidden></p>
+    <p class="review-count" id="reviewYears" hidden></p>
     <div class="review-list" id="reviewList"></div>
 
     <p class="review-empty" id="reviewEmpty" hidden>
       <strong id="reviewEmptyTitle">No reviews yet</strong>
       <span id="reviewEmptyText">The first review is coming soon.</span>
+      <button type="button" class="site-btn" id="reviewClearSearch" hidden><span class="action-label">Clear search</span></button>
     </p>
 
     <noscript>
@@ -72,7 +78,13 @@
       <p>About this site: my movie, TV, book, game and music reviews. No cookies, no accounts, no tracking. Your theme choice is saved in this browser only.</p>
       <p>Updated December 23, 2026.</p>
       <div class="foot-actions"><button type="button" class="site-btn" data-share><span class="action-label">Share this page</span></button></div>
-      <nav class="foot-links" aria-label="Site links"><a href="https://jao.life/">jao.life</a> <a href="https://updates.jao.life/">Updates</a> <a href="https://privacy.jao.life/">Privacy policy</a></nav>
+      <div class="text-size-switch" role="group" aria-label="Text size">
+        <span class="text-size-label">Text size</span>
+        <button type="button" data-text-size="small" aria-pressed="false">Small</button>
+        <button type="button" data-text-size="medium" aria-pressed="false">Medium</button>
+        <button type="button" data-text-size="large" aria-pressed="false">Large</button>
+      </div>
+      <nav class="foot-links" aria-label="Site links"><a href="https://jao.life/">jao.life</a> <a href="./best.html">Best of</a> <a href="./feed.xml">RSS feed</a> <a href="https://updates.jao.life/">Updates</a> <a href="https://privacy.jao.life/">Privacy policy</a></nav>
     </footer>
   </main>
 

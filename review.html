@@ -5,6 +5,7 @@
   <title>Review — jao.life</title>
   <meta name="description" content="A review by John Ogletree: what I watched, played or read, and what I thought.">
   <link rel="canonical" href="https://review.jao.life/review.html">
+  <link rel="alternate" type="application/rss+xml" title="Reviews — jao.life" href="https://review.jao.life/feed.xml">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="review.jao.life">
   <meta property="og:title" content="Review — jao.life">
@@ -34,6 +35,7 @@
   <script src="./app.js" defer></script>
 </head>
 <body class="page-links page-review" data-review-page="review">
+  <div class="review-progress" id="reviewProgress" hidden><span id="reviewProgressBar"></span></div>
   <main class="review-shell review-shell-article">
     <a class="review-back" href="./">← All reviews</a>
 
@@ -42,6 +44,7 @@
         <div class="review-card-top">
           <span class="review-badge" id="reviewKind"></span>
           <span class="review-date" id="reviewDate"></span>
+          <span class="review-date" id="reviewReadTime" hidden></span>
         </div>
         <div class="review-article-title-row">
           <h1 class="review-article-title" id="reviewTitle"></h1>
@@ -57,8 +60,28 @@
       <figure class="review-article-cover" id="reviewCover" hidden>
         <img id="reviewCoverImg" alt="" width="1200" height="675">
       </figure>
+      <div class="review-spoiler" id="reviewSpoiler" hidden>
+        <p>This review talks about the story. It has spoilers.</p>
+        <button type="button" class="site-btn" id="reviewSpoilerBtn" aria-expanded="false"><span class="action-label">Show review</span></button>
+      </div>
       <div class="review-article-body" id="reviewBody"></div>
+      <section class="review-scores" id="reviewScores" hidden aria-labelledby="reviewScoresTitle">
+        <h2 id="reviewScoresTitle">Score by part</h2>
+        <ul id="reviewScoresList"></ul>
+      </section>
       <p class="review-article-link" id="reviewLink" hidden><a id="reviewLinkAnchor" href="#" target="_blank" rel="noopener noreferrer"></a></p>
+      <div class="review-article-actions">
+        <button type="button" class="site-btn" id="reviewCopyReview" data-copy="" data-copied-label="Review copied"><span class="action-label">Copy review</span></button>
+        <button type="button" class="site-btn" id="reviewShareImage" hidden><span class="action-label">Share image</span></button>
+      </div>
+      <nav class="review-article-nav" id="reviewNav" aria-label="More reviews" hidden>
+        <a id="reviewPrev" hidden></a>
+        <a id="reviewNext" hidden></a>
+      </nav>
+      <section class="review-related" id="reviewRelated" hidden aria-labelledby="reviewRelatedTitle">
+        <h2 id="reviewRelatedTitle">More reviews</h2>
+        <div class="review-list" id="reviewRelatedList"></div>
+      </section>
     </article>
 
     <section class="review-empty" id="reviewNotFound" hidden>
@@ -70,7 +93,13 @@
       <p>About this site: my movie, TV, book, game and music reviews. No cookies, no accounts, no tracking. Your theme choice is saved in this browser only.</p>
       <p>Updated December 23, 2026.</p>
       <div class="foot-actions"><button type="button" class="site-btn" data-share><span class="action-label">Share this page</span></button></div>
-      <nav class="foot-links" aria-label="Site links"><a href="https://jao.life/">jao.life</a> <a href="https://updates.jao.life/">Updates</a> <a href="https://privacy.jao.life/">Privacy policy</a></nav>
+      <div class="text-size-switch" role="group" aria-label="Text size">
+        <span class="text-size-label">Text size</span>
+        <button type="button" data-text-size="small" aria-pressed="false">Small</button>
+        <button type="button" data-text-size="medium" aria-pressed="false">Medium</button>
+        <button type="button" data-text-size="large" aria-pressed="false">Large</button>
+      </div>
+      <nav class="foot-links" aria-label="Site links"><a href="https://jao.life/">jao.life</a> <a href="./">All reviews</a> <a href="./best.html">Best of</a> <a href="./feed.xml">RSS feed</a> <a href="https://updates.jao.life/">Updates</a> <a href="https://privacy.jao.life/">Privacy policy</a></nav>
     </footer>
   </main>
 

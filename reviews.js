@@ -6,8 +6,10 @@
 // date:   optional YYYY-MM-DD (the day you post the review; leave it out to hide the date)
 // body:   a list of strings: paragraphs, headings that start with "## ",
 //         and bullet lines that start with "- "
-// cover:  optional cover art URL; must start with "https://media.jao.life/"
-// link:   optional page about the work; leave it out if there is none
+// cover:   optional cover art URL; must start with "https://media.jao.life/"
+// link:    optional page about the work; leave it out if there is none
+// spoiler: optional true to hide the body behind a Show review button
+// scores:  optional list of part scores, each { name: "Story", value: 4.5 }
 //
 // Example:
 // {
