@@ -4,6 +4,11 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-23
 
+### 21:25 ET
+
+- Add a Listen to review button beside the title, in the same row as the Share this review button. It reads the title, summary, details and body aloud with the browser's built-in speech voice, changes to Stop listening while it speaks, and stops when the page is left. It stays hidden on a browser with no speech.
+- Bump the cache to `review-page-v12`.
+
 ### 21:20 ET
 
 - Put the review title and the Share this review button in one row at the top of each review. The button sits beside the title and wraps below it when the row is full.

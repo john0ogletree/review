@@ -30,7 +30,7 @@ Reviews with a `date` are sorted newest first; reviews without a date come after
 
 ## Privacy and offline use
 
-The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. Each review has a Share this review button beside the title at the top that shares the review link and title, with a copy fallback. The footer has an About this site note, the updated date, a Share this page button, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `css.jao.life/site.js`. The banner comes from `banner.jao.life` and the tip dialog from `tip.jao.life`; the tip script loads only when you tap the tip card. A service worker keeps the pages, the review list, the page script, the shared stylesheet and the shared helper script for offline use in the cache `review-page-v11`. It also clears the banner's saved hide choice so the strip shows again on each visit. Change the cache name when a change must not stay in an old copy.
+The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. Each review has a Listen to review button beside the title at the top. It reads the review aloud with the speech voice built into the browser, and it hides on a browser with no speech. The site makes no network request for it. Beside it is a Share this review button that shares the review link and title, with a copy fallback. The footer has an About this site note, the updated date, a Share this page button, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `css.jao.life/site.js`. The banner comes from `banner.jao.life` and the tip dialog from `tip.jao.life`; the tip script loads only when you tap the tip card. A service worker keeps the pages, the review list, the page script, the shared stylesheet and the shared helper script for offline use in the cache `review-page-v12`. It also clears the banner's saved hide choice so the strip shows again on each visit. Change the cache name when a change must not stay in an old copy.
 
 The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `review/favicon.svg`, `review/icon-192.png`, `review/icon-512.png`, `review/apple-touch-icon.png` and `review/og.png`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white.
 
@@ -44,7 +44,7 @@ The page is one centred column up to 720 px wide. Cards and text scale with the 
 - `review.html` — the single review page, opened with `?slug=`.
 - `reviews.js` — the review data. Add reviews here.
 - `app.js` — builds the list, filters, single review view, tip dock and offline registration.
-- `sw.js` — keeps the pages, data and shared files for offline use. The cache is named `review-page-v11`; change that name when a change must not stay in an old copy.
+- `sw.js` — keeps the pages, data and shared files for offline use. The cache is named `review-page-v12`; change that name when a change must not stay in an old copy.
 - `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the subdomain name for GitHub Pages.

@@ -294,6 +294,68 @@
     if (el) el.setAttribute('content', value);
   }
 
+  // The words the Listen to review button reads aloud: the same text the
+  // page shows, with the headings and bullet marks taken out.
+  function listenText(review) {
+    var parts = [review.title];
+    if (review.summary) parts.push(review.summary);
+    var meta = metaText(review);
+    if (meta) parts.push(meta.replace(/\s*·\s*/g, ', '));
+    review.body.forEach(function (part) {
+      parts.push(part.replace(/^##\s+/, '').replace(/^-\s+/, ''));
+    });
+    return parts.join(' ').replace(/\s+/g, ' ').trim();
+  }
+
+  // Read the review aloud with the voice built into the browser. No network
+  // request is made by this site. On a browser with no speech, the button
+  // stays hidden.
+  function initListen(review) {
+    var btn = document.getElementById('reviewListen');
+    if (!btn) return;
+    var synth = window.speechSynthesis;
+    if (!synth || typeof window.SpeechSynthesisUtterance !== 'function') {
+      btn.hidden = true;
+      return;
+    }
+    var label = btn.querySelector('.action-label');
+    var speaking = false;
+
+    function reset() {
+      speaking = false;
+      btn.removeAttribute('data-shared');
+      if (label) label.textContent = 'Listen to review';
+    }
+
+    function stop() {
+      synth.cancel();
+      reset();
+    }
+
+    btn.addEventListener('click', function () {
+      if (speaking) {
+        stop();
+        return;
+      }
+      synth.cancel();
+      var utterance = new SpeechSynthesisUtterance(listenText(review));
+      utterance.lang = document.documentElement.lang || 'en';
+      utterance.onend = reset;
+      utterance.onerror = reset;
+      speaking = true;
+      btn.setAttribute('data-shared', 'true');
+      if (label) label.textContent = 'Stop listening';
+      synth.speak(utterance);
+    });
+
+    window.addEventListener('pagehide', stop);
+    window.addEventListener('beforeunload', stop);
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden && speaking) stop();
+    });
+    btn.hidden = false;
+  }
+
   function initReview() {
     var article = document.getElementById('reviewArticle');
     var notFound = document.getElementById('reviewNotFound');
@@ -394,6 +456,7 @@
       shareBtn.setAttribute('data-share', canonical);
       shareBtn.setAttribute('data-share-title', pageTitle);
     }
+    initListen(review);
     document.title = pageTitle;
     setMeta('name', 'description', summary);
     setMeta('property', 'og:title', pageTitle);
