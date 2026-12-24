@@ -40,6 +40,12 @@ window.JAO_REVIEWS = [
     rating: 1.3,
     summary: "How to Dismantle a Legacy in Real Time",
     cover: "https://media.jao.life/review/covers/avengers-doomsday.jpg",
+    scores: [
+      { name: "Story", value: 0.8 },
+      { name: "Characters", value: 1.5 },
+      { name: "Action", value: 1.2 },
+      { name: "Visuals", value: 1.0 }
+    ],
     body: [
       "Spoilers ahead for Avengers: Doomsday.",
       "If you ask me, Avengers: Doomsday isn’t just a misfire—it is a masterclass in how to systematically dismantle a cinematic legacy in real time. For nearly twenty years, Marvel Studios built one of the most cohesive, emotionally resonant sagas in modern pop culture. With this entry, Anthony and Joe Russo don’t just stumble; they actively strip away the weight, discipline, and earned emotion that once made the Avengers banner untouchable, reducing a generational phenomenon to hollow corporate nostalgia.",
@@ -79,6 +85,12 @@ window.JAO_REVIEWS = [
     rating: 4.8,
     summary: "The Golden Standard of the Sophisticated Farce",
     cover: "https://media.jao.life/review/covers/frasier.jpg",
+    scores: [
+      { name: "Writing", value: 5 },
+      { name: "Cast", value: 5 },
+      { name: "Comedy", value: 4.8 },
+      { name: "Heart", value: 4.6 }
+    ],
     body: [
       "If you ask me, the original 1993–2004 run of Frasier is not merely one of the most successful spin-offs in television history—it is a masterclass in how to build, maintain, and elevate an 11-season comedy legacy without losing its soul. For over a decade and across 264 episodes on NBC, creators David Angell, Peter Casey, and David Lee took a pompous supporting barfly from Cheers and transformed him into the epicenter of American sitcom perfection. While most television shows collapse under the weight of their own longevity, the original Frasier remained a dizzyingly sharp, emotionally grounded, and relentlessly witty exploration of human insecurity, family friction, and intellectual vanity.",
       "From where I’m sitting, this 1993–2004 run remains the pinnacle of multi-cam network television—a masterwork of theatrical farce disguised as a Seattle radio psychiatrist's midlife crisis. Even when the series occasionally dragged during its mid-to-late years (especially around the transition into the post-Niles-and-Daphne courtship era), its baseline of writing, performance, and clockwork comedic timing was untouchable. It proved that television could be unapologetically erudite and endlessly accessible all at once, blending highbrow cultural snobbery with lowbrow slapstick in a way that hasn’t been replicated since.",

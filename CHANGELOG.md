@@ -4,6 +4,11 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-23
 
+### 22:25 ET
+
+- Add scores to the Frasier and Avengers: Doomsday reviews, so the Score by part table shows on both review pages. Frasier: Writing 5 / 5, Cast 5 / 5, Comedy 4.8 / 5, Heart 4.6 / 5. Avengers: Doomsday: Story 0.8 / 5, Characters 1.5 / 5, Action 1.2 / 5, Visuals 1.0 / 5.
+- Bump the cache to `review-page-v15`.
+
 ### 21:45 ET
 
 - Fix the kind headings on the Best of page, so Movies and TV show above their top review.
