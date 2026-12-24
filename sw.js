@@ -2,9 +2,9 @@
 // so the site opens with no network. The network answers first when there is
 // one, and a changed file shows on the next visit.
 
-const CACHE = 'review-page-v18';
+const CACHE = 'review-page-v19';
 const CSS = 'https://css.jao.life/kernel.css';
-const SITE = 'https://css.jao.life/site.js';
+const SITE = 'https://js.jao.life/site.js?v=1';
 const FILES = ['./', './index.html', './review.html', './best.html', './r/avengers-doomsday-2026/', './r/frasier-1993-2004/', './reviews.js', './app.js', './feed.xml'];
 
 self.addEventListener('install', (event) => {

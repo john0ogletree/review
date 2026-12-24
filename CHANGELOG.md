@@ -4,6 +4,10 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-24
 
+### 18:20 ET
+
+- Load the shared helper script from `js.jao.life` as `https://js.jao.life/site.js?v=1` on every page, allow `https://js.jao.life` in the content security policy, bump the cache to `review-page-v19` and update the README.
+
 ### 00:48 ET
 
 - Remove the optional `date` field: take out the date on cards and review pages, the month headings, the reviews-by-year line, the `datePublished` field in the Review data and date sorting. The list now sorts by Title A–Z by default, then Highest rated and Lowest rated.
