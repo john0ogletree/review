@@ -389,6 +389,11 @@
     var summary = review.summary || ('Review of ' + review.title + ' on review.jao.life.');
     var pageTitle = review.title + ' — Review — jao.life';
     var canonical = 'https://review.jao.life/review.html?slug=' + encodeURIComponent(review.slug);
+    var shareBtn = document.getElementById('reviewShare');
+    if (shareBtn) {
+      shareBtn.setAttribute('data-share', canonical);
+      shareBtn.setAttribute('data-share-title', pageTitle);
+    }
     document.title = pageTitle;
     setMeta('name', 'description', summary);
     setMeta('property', 'og:title', pageTitle);
