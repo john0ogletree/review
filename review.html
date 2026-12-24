@@ -38,15 +38,17 @@
     <a class="review-back" href="./">← All reviews</a>
 
     <article class="review-article" id="reviewArticle" hidden>
-      <div class="review-article-share">
-        <button type="button" class="site-btn" id="reviewShare"><span class="action-label">Share this review</span></button>
-      </div>
       <header class="review-article-head">
         <div class="review-card-top">
           <span class="review-badge" id="reviewKind"></span>
           <span class="review-date" id="reviewDate"></span>
         </div>
-        <h1 class="review-article-title" id="reviewTitle"></h1>
+        <div class="review-article-title-row">
+          <h1 class="review-article-title" id="reviewTitle"></h1>
+          <div class="review-article-share">
+            <button type="button" class="site-btn" id="reviewShare"><span class="action-label">Share this review</span></button>
+          </div>
+        </div>
         <p class="review-article-summary" id="reviewSummary" hidden></p>
         <p class="review-meta" id="reviewMeta"></p>
         <p class="review-rating review-article-rating" id="reviewRating" hidden></p>
