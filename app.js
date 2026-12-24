@@ -152,7 +152,7 @@
   }
 
   function reviewCanonical(review) {
-    return 'https://review.jao.life/' + reviewHref(review);
+    return 'https://review.jao.life' + reviewHref(review);
   }
 
   function readingMinutes(review) {

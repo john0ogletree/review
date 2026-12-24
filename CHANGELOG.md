@@ -4,6 +4,11 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-24
 
+### 00:42 ET
+
+- Fix the share, copy and image links on the review pages, so each link has one slash, as in `https://review.jao.life/r/frasier-1993-2004/`.
+- Bump the cache to `review-page-v17`.
+
 ### 00:29 ET
 
 - Add a static page for each review at `r/frasier-1993-2004/` and `r/avengers-doomsday-2026/`, with the review title, summary, cover picture and Review data in the HTML, so a shared review link shows the review card. List and share links now use these pages, and `review.html?slug=` still works. Add the pages to the offline cache and bump it to `review-page-v16`.
