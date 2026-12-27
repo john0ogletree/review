@@ -2,6 +2,12 @@
 
 Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-27
+
+### 09:12 ET
+
+- Add a work in progress notice box under the title on the review list and Best of pages and under the back link on a review page, plus a line in the footer of every page. The notice uses the `.site-wip` rule in `kernel.css`. Bump the cache to `review-page-v20` and update the README.
+
 ## 2026-12-24
 
 ### 18:20 ET
