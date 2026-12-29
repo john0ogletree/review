@@ -31,74 +31,74 @@
   <link rel="icon" href="https://media.jao.life/review/favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="https://media.jao.life/review/favicon.svg" sizes="any">
   <link rel="stylesheet" href="https://css.jao.life/kernel.css">
-  <script src="https://js.jao.life/site.js?v=1"></script>
+  <script src="https://js.jao.life/site.js?v=2"></script>
   <script src="./reviews.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
-<body class="page-links page-review" data-review-page="index">
-  <main class="review-shell">
-    <header class="review-head">
-      <div class="review-icon" aria-hidden="true"><img src="https://media.jao.life/review/favicon.svg" width="56" height="56" alt=""></div>
-      <div class="review-head-copy">
-        <p class="review-kicker">jao.life</p>
-        <h1 class="review-title">Reviews</h1>
-        <p class="review-lead">Movies, TV, books, games and music. What I watched, played and read, and what I thought.</p>
+<body  data-review-page="index" data-page="links review" class="print:p-0-rv print:bg-ffffff print:color-000000">
+  <main class="w-100 max-w-720px ml-auto mr-auto">
+    <header class="display-flex items-center-rv gap-clamp-10px-2-2vw-18px m-0-0-clamp-16px-3-4vw-26px max-w-300:flex-dir-column max-w-300:items-flex-start max-w-300:gap-8px">
+      <div class="flex-none display-grid place-center-rv w-clamp-52px-11vw-78px aspect-1-rv overflow-hidden-rv border-1px-solid-var-favicon-border-rv rounded-clamp-14px-3vw-22px bg-var-favicon-bg shadow-var-card-shadow" aria-hidden="true"><img class="w-100 h-100" src="https://media.jao.life/review/favicon.svg" width="56" height="56" alt=""></div>
+      <div class="min-w-0">
+        <p class="m-0-0-2px color-var-accent fs-max-12px-calc-10px-0-25vw fw-700 ls-0-14em lh-1-3 text-transform-uppercase">jao.life</p>
+        <h1 class="m-0-0-4px fs-clamp-32px-7-4vw-46px fw-700 ls-neg-0-02em lh-1-05 max-w-300:fs-30px">Reviews</h1>
+        <p class="max-w-56ch color-var-text-secondary fs-max-14px-calc-12-5px-0-35vw lh-1-5">Movies, TV, books, games and music. What I watched, played and read, and what I thought.</p>
       </div>
     </header>
 
-    <p class="site-wip"><strong>This site is a work in progress.</strong> Some pages and details may be missing or may change.</p>
+    <p class="m-0 mb-14px p-10px-12px border-1px-solid-var-line rounded-12px bg-surface text-text-primary text-max-14px-calc-12-5px-0-3vw leading-1-45"><strong>This site is a work in progress.</strong> Some pages and details may be missing or may change.</p>
 
-    <section class="review-tools" id="reviewTools" aria-label="Find a review" hidden>
-      <div class="review-search">
-        <svg class="review-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <section class="m-0-0-12px" id="reviewTools" aria-label="Find a review" hidden>
+      <div class="position-relative-rv display-flex items-center-rv m-0-0-10px">
+        <svg class="position-absolute-rv left-14px w-17px h-17px color-var-text-secondary pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
-        <input type="search" id="reviewSearch" class="review-search-input" placeholder="Search reviews..." aria-label="Search reviews" aria-keyshortcuts="/" autocomplete="off">
-        <span class="review-search-key" aria-hidden="true">/</span>
+        <input type="search" id="reviewSearch" class="webkit-appearance-none-rv appearance-none-rv w-100 min-h-44px-rv m-0-rv p-0-14px-0-40px border-1px-solid-var-border rounded-999px bg-var-surface color-var-text-primary font-inherit fs-max-12px-calc-12px-0-16vw lh-1-3 outline-none-rv transition-background-color-0-15s-ease-border-color-0-15s-ease-box-shadow-0-15s-ease placeholder-color-var-text-secondary placeholder-opacity-1-rv focus-bc-var-accent focus-bg-var-surface-hover focus-shadow-0-0-0-3px-var-accent-ring-rv motion-reduce:transition-none" placeholder="Search reviews..." aria-label="Search reviews" aria-keyshortcuts="/" autocomplete="off">
+        <span class="display-none fine-hover:position-absolute fine-hover:right-12px fine-hover:items-center fine-hover:justify-center fine-hover:min-w-22px fine-hover:h-22px fine-hover:p-0-5px fine-hover:border-1px-solid-var-border fine-hover:rounded-6px fine-hover:bg-var-bg fine-hover:color-var-text-secondary fine-hover:ff-var-jao-font-mono fine-hover:fs-12px fine-hover:lh-1 fine-hover:pointer-events-none fine-hover:display-inline-flex" aria-hidden="true" hidden>/</span>
       </div>
-      <div class="filter-row review-filters" id="reviewFilters" role="group" aria-label="Filter reviews"></div>
-      <div class="filter-row review-filters" id="reviewSort" role="group" aria-label="Sort reviews"></div>
-      <div class="filter-row review-filters" id="reviewRatingFilter" role="group" aria-label="Filter by rating"></div>
+      <div class="justify-flex-start gap-8px-rv m-0-rv display-flex flex-wrap-wrap items-center-rv" id="reviewFilters" role="group" aria-label="Filter reviews"></div>
+      <div class="justify-flex-start gap-8px-rv m-0-rv display-flex flex-wrap-wrap items-center-rv" id="reviewSort" role="group" aria-label="Sort reviews"></div>
+      <div class="justify-flex-start gap-8px-rv m-0-rv display-flex flex-wrap-wrap items-center-rv" id="reviewRatingFilter" role="group" aria-label="Filter by rating"></div>
     </section>
 
-    <p class="review-count" id="reviewCount" role="status" aria-live="polite" hidden></p>
-    <div class="review-list" id="reviewList"></div>
+    <p class="m-0-0-8px color-var-text-secondary fs-max-12px-calc-11-4px-0-14vw lh-1-4" id="reviewCount" role="status" aria-live="polite" hidden></p>
+    <div class="display-grid grid-cols-1fr gap-10px-rv" id="reviewList"></div>
 
-    <p class="review-empty" id="reviewEmpty" hidden>
+    <p class="m-0-rv p-clamp-18px-4vw-28px border-1px-dashed-var-border-hover rounded-16px bg-var-surface color-var-text-secondary text-align-center" id="reviewEmpty" hidden>
       <strong id="reviewEmptyTitle">No reviews yet</strong>
       <span id="reviewEmptyText">The first review is coming soon.</span>
-      <button type="button" class="site-btn" id="reviewClearSearch" hidden><span class="action-label">Clear search</span></button>
+      <button type="button" class="inline-flex items-center justify-center gap-6px min-h-44px min-w-44px px-14px py-0 border-1px-solid-hairline rounded-10px bg-panel-soft text-primary-soft font-inherit text-max-12px-calc-11-4px-0-14vw leading-1-2 text-center no-underline cursor-pointer transition-border-bg-color-0-15s-ease hover-border-accent-soft active-transform-scale-0-98 data-copied-true-border-accent-soft data-shared-true-border-accent-soft focus-visible-outline-accent-2 motion-reduce:transition-none-2 motion-reduce:active-transform-none" id="reviewClearSearch" hidden><span data-action-label>Clear search</span></button>
     </p>
 
     <noscript>
-      <p class="review-noscript">Reviews need JavaScript to show. The review list is in reviews.js.</p>
+      <p class="max-w-60ch m-12px-auto-0 color-var-text-secondary fs-max-12px-calc-11-4px-0-14vw text-align-center">Reviews need JavaScript to show. The review list is in reviews.js.</p>
     </noscript>
 
-    <footer class="site-foot">
-      <p>About this site: my movie, TV, book, game and music reviews. This site is a work in progress. No cookies, no accounts, no tracking. Your theme choice is saved in this browser only.</p>
-      <p>Updated December 24, 2026.</p>
-      <div class="foot-actions"><button type="button" class="site-btn" data-share><span class="action-label">Share this page</span></button></div>
-      <div class="text-size-switch" role="group" aria-label="Text size">
-        <span class="text-size-label">Text size</span>
-        <button type="button" data-text-size="small" aria-pressed="false">Small</button>
-        <button type="button" data-text-size="medium" aria-pressed="false">Medium</button>
-        <button type="button" data-text-size="large" aria-pressed="false">Large</button>
+    <footer class="w-full max-w-100pct mt-calc-14px-0-5vw mx-auto pt-10px px-0 pb-14px border-t-hairline text-secondary-soft text-max-12px-calc-11-4px-0-14vw leading-1-5 text-center print:display-none" data-site-foot>
+      <p class="my-6px mx-auto max-w-62ch">About this site: my movie, TV, book, game and music reviews. This site is a work in progress. No cookies, no accounts, no tracking. Your theme choice is saved in this browser only.</p>
+      <p class="my-6px mx-auto max-w-62ch">Updated December 24, 2026.</p>
+      <div class="flex flex-wrap items-center justify-center gap-8px my-6px mx-auto"><button type="button" class="inline-flex items-center justify-center gap-6px min-h-44px min-w-44px px-14px py-0 border-1px-solid-hairline rounded-10px bg-panel-soft text-primary-soft font-inherit text-max-12px-calc-11-4px-0-14vw leading-1-2 text-center no-underline cursor-pointer transition-border-bg-color-0-15s-ease hover-border-accent-soft active-transform-scale-0-98 data-copied-true-border-accent-soft data-shared-true-border-accent-soft focus-visible-outline-accent-2 motion-reduce:transition-none-2 motion-reduce:active-transform-none" data-share><span data-action-label>Share this page</span></button></div>
+      <div class="display-flex flex-wrap-wrap items-center-rv justify-center gap-6px-rv m-6px-auto-0 print:display-none-rv" role="group" aria-label="Text size">
+        <span class="color-var-text-secondary fs-max-12px-calc-11-4px-0-14vw">Text size</span>
+        <button type="button" class="min-h-44px-rv min-w-44px-rv p-0-12px-rv border-1px-solid-var-border rounded-999px bg-var-surface color-var-text-secondary font-inherit fs-max-12px-calc-11-4px-0-14vw lh-1-2 cursor-pointer transition-border-color-0-15s-ease-color-0-15s-ease aria-pressed-true-bc-var-accent aria-pressed-true-bg-var-badge-bg aria-pressed-true-color-var-text-primary aria-pressed-true-fw-600 focus-visible-outline-2px-solid-var-accent focus-visible-outline-offset-2px motion-reduce:transition-none" data-text-size="small" aria-pressed="false">Small</button>
+        <button type="button" class="min-h-44px-rv min-w-44px-rv p-0-12px-rv border-1px-solid-var-border rounded-999px bg-var-surface color-var-text-secondary font-inherit fs-max-12px-calc-11-4px-0-14vw lh-1-2 cursor-pointer transition-border-color-0-15s-ease-color-0-15s-ease aria-pressed-true-bc-var-accent aria-pressed-true-bg-var-badge-bg aria-pressed-true-color-var-text-primary aria-pressed-true-fw-600 focus-visible-outline-2px-solid-var-accent focus-visible-outline-offset-2px motion-reduce:transition-none" data-text-size="medium" aria-pressed="false">Medium</button>
+        <button type="button" class="min-h-44px-rv min-w-44px-rv p-0-12px-rv border-1px-solid-var-border rounded-999px bg-var-surface color-var-text-secondary font-inherit fs-max-12px-calc-11-4px-0-14vw lh-1-2 cursor-pointer transition-border-color-0-15s-ease-color-0-15s-ease aria-pressed-true-bc-var-accent aria-pressed-true-bg-var-badge-bg aria-pressed-true-color-var-text-primary aria-pressed-true-fw-600 focus-visible-outline-2px-solid-var-accent focus-visible-outline-offset-2px motion-reduce:transition-none" data-text-size="large" aria-pressed="false">Large</button>
       </div>
-      <nav class="foot-links" aria-label="Site links"><a href="https://jao.life/">jao.life</a> <a href="./best.html">Best of</a> <a href="./feed.xml">RSS feed</a> <a href="https://updates.jao.life/">Updates</a> <a href="https://privacy.jao.life/">Privacy policy</a></nav>
+      <nav class="flex flex-wrap items-center justify-center gap-x-2px" aria-label="Site links"><a class="inline-flex items-center justify-center min-h-44px px-10px rounded-8px color-inherit underline underline-offset-18em hover-color-text-primary-soft" href="https://jao.life/">jao.life</a> <a class="inline-flex items-center justify-center min-h-44px px-10px rounded-8px color-inherit underline underline-offset-18em hover-color-text-primary-soft" href="./best.html">Best of</a> <a class="inline-flex items-center justify-center min-h-44px px-10px rounded-8px color-inherit underline underline-offset-18em hover-color-text-primary-soft" href="./feed.xml">RSS feed</a> <a class="inline-flex items-center justify-center min-h-44px px-10px rounded-8px color-inherit underline underline-offset-18em hover-color-text-primary-soft" href="https://updates.jao.life/">Updates</a> <a class="inline-flex items-center justify-center min-h-44px px-10px rounded-8px color-inherit underline underline-offset-18em hover-color-text-primary-soft" href="https://privacy.jao.life/">Privacy policy</a></nav>
     </footer>
   </main>
 
   <!-- The tip card, pinned to the bottom edge. The banner script adds the
        strip under it. -->
-  <div class="dock fixed left-0 right-0 bottom-0 z-30 flex flex-col items-end gap-1 pointer-events-none max-w-240:var-card-gap">
-    <button type="button" class="tip-card mr-1 pointer-events-auto flex items-center gap-2 max-w-1 p-2 bg-surface border-1 rounded-1 text-text-primary font-family-inherit text-left cursor-pointer shadow-1 hover-bg-surface-hover hover-border-hex-3f3f46 focus-visible-outline-1 focus-visible-outline-offset-1 max-h-480:gap-4 max-h-480:p-3 max-h-480:rounded-2 max-h-360:hidden max-w-240:gap-strip max-w-240:mr-2 max-w-240:p-10 max-w-240:max-w-3 max-w-240:rounded-2 light:hover-border-hex-cfcfd6 light:shadow-2" data-tip-open="" aria-label="Send a tip">
-      <span class="tip-card-dot flex-none w-2 h-1 rounded-pill bg-hex-a4c639 max-h-360:w-5 max-h-360:h-4 max-w-240:w-5 max-w-240:h-4" aria-hidden="true"></span>
-      <span class="tip-card-text flex flex-col gap-3 min-w-0">
-        <span class="tip-card-title text-1 font-semibold leading-1 max-h-480:text-3 max-h-360:text-4 max-w-240:text-4 max-w-240:leading-6">Send a tip</span>
-        <span class="tip-card-sub text-2 text-text-secondary leading-2 max-h-480:hidden max-w-240:hidden">PayPal · Cash App · Venmo · Chime · Bitcoin</span>
+  <div class="fixed left-0 right-0 bottom-0 z-30 flex flex-col items-end gap-1 pointer-events-none max-w-240:var-card-gap" data-banner>
+    <button type="button" class="mr-1 pointer-events-auto flex items-center gap-2 max-w-1 p-2 bg-surface border-1 rounded-1 text-text-primary font-family-inherit text-left cursor-pointer shadow-1 hover-bg-surface-hover hover-border-hex-3f3f46 focus-visible-outline-1 focus-visible-outline-offset-1 max-h-480:gap-4 max-h-480:p-3 max-h-480:rounded-2 max-h-360:hidden max-w-240:gap-strip max-w-240:mr-2 max-w-240:p-10 max-w-240:max-w-3 max-w-240:rounded-2 light:hover-border-hex-cfcfd6 light:shadow-2" data-tip-open="" aria-label="Send a tip">
+      <span class="flex-none w-2 h-1 rounded-pill bg-hex-a4c639 max-h-360:w-5 max-h-360:h-4 max-w-240:w-5 max-w-240:h-4" aria-hidden="true"></span>
+      <span class="flex flex-col gap-3 min-w-0">
+        <span class="text-1 font-semibold leading-1 max-h-480:text-3 max-h-360:text-4 max-w-240:text-4 max-w-240:leading-6">Send a tip</span>
+        <span class="text-2 text-text-secondary leading-2 max-h-480:hidden max-w-240:hidden">PayPal · Cash App · Venmo · Chime · Bitcoin</span>
       </span>
-      <svg class="tip-card-arrow flex-none w-3 h-2 text-text-secondary max-h-480:w-4 max-h-480:h-3 max-h-360:w-6 max-h-360:h-5 max-w-240:w-6 max-w-240:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg class="flex-none w-3 h-2 text-text-secondary max-h-480:w-4 max-h-480:h-3 max-h-360:w-6 max-h-360:h-5 max-w-240:w-6 max-w-240:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M9 6l6 6-6 6"></path>
       </svg>
     </button>

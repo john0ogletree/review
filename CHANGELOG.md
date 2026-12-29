@@ -2,6 +2,12 @@
 
 Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-29
+
+### 18:18 ET
+
+- Replace the review page classes with utility classes and data hooks. Update the pages and scripts to the new utility classes, the shared footer and buttons, and the new `site.js?v=2`. Bump the cache to `review-page-v21`.
+
 ## 2026-12-27
 
 ### 09:12 ET
