@@ -76,14 +76,14 @@
 
   <!-- The tip card, pinned to the bottom edge. The banner script adds the
        strip under it. -->
-  <div class="dock fixed left-0 right-0 bottom-0 z-30 flex flex-col items-end gap-1 pointer-events-none max-w-240:var-card-gap">
-    <button type="button" class="tip-card mr-1 pointer-events-auto flex items-center gap-2 max-w-1 p-2 bg-surface border-1 rounded-1 text-text-primary font-family-inherit text-left cursor-pointer shadow-1 hover-bg-surface-hover hover-border-hex-3f3f46 focus-visible-outline-1 focus-visible-outline-offset-1 max-h-480:gap-4 max-h-480:p-3 max-h-480:rounded-2 max-h-360:hidden max-w-240:gap-strip max-w-240:mr-2 max-w-240:p-10 max-w-240:max-w-3 max-w-240:rounded-2 light:hover-border-hex-cfcfd6 light:shadow-2" data-tip-open="" aria-label="Send a tip">
-      <span class="tip-card-dot flex-none w-2 h-1 rounded-pill bg-hex-a4c639 max-h-360:w-5 max-h-360:h-4 max-w-240:w-5 max-w-240:h-4" aria-hidden="true"></span>
-      <span class="tip-card-text flex flex-col gap-3 min-w-0">
-        <span class="tip-card-title text-1 font-semibold leading-1 max-h-480:text-3 max-h-360:text-4 max-w-240:text-4 max-w-240:leading-6">Send a tip</span>
-        <span class="tip-card-sub text-2 text-text-secondary leading-2 max-h-480:hidden max-w-240:hidden">PayPal · Cash App · Venmo · Chime · Bitcoin</span>
+  <div class="dock">
+    <button type="button" class="tip-card" data-tip-open="" aria-label="Send a tip">
+      <span class="tip-card-dot" aria-hidden="true"></span>
+      <span class="tip-card-text">
+        <span class="tip-card-title">Send a tip</span>
+        <span class="tip-card-sub">PayPal · Cash App · Venmo · Chime · Bitcoin</span>
       </span>
-      <svg class="tip-card-arrow flex-none w-3 h-2 text-text-secondary max-h-480:w-4 max-h-480:h-3 max-h-360:w-6 max-h-360:h-5 max-w-240:w-6 max-w-240:h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg class="tip-card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M9 6l6 6-6 6"></path>
       </svg>
     </button>

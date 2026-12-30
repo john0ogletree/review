@@ -4,6 +4,10 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 12:18 ET
+
+- Replace utility classes on the review pages with semantic component names, including the tip dock markup, and bump the saved copy to `review-page-v22`.
+
 ### 10:01 ET
 
 - Load the page style sheet `review.css` from `css.jao.life` after `kernel.css`, keep it in the service worker, and bump the saved copy to `review-page-v21`.

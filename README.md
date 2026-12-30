@@ -123,7 +123,7 @@ In print, the banner, tip card, buttons, and navigation are hidden, leaving the 
 - `feed.xml` — the RSS feed of reviews. Update it when you add a review.
 - `reviews.js` — the review data. Add reviews here.
 - `app.js` — builds the list, filters, sort, Best of page, single review view, text size, listen, copy, share image, progress bar, tip dock, and starting the offline helper.
-- `sw.js` — keeps the pages, data, and shared files for offline use. The saved copy is named `review-page-v21`. Change that name when a change must not stay in an old copy.
+- `sw.js` — keeps the pages, data, and shared files for offline use. The saved copy is named `review-page-v22`. Change that name when a change must not stay in an old copy.
 - `sitemap.xml` — the list of pages for search engines.
 - `robots.txt` — lets search engines read the site and points at the sitemap.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
