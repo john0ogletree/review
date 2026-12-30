@@ -1,6 +1,6 @@
-# review.jao.life
+# john0ogletree.github.io/review
 
-My reviews of movies, TV, books, games, and music at [review.jao.life](https://review.jao.life).
+My reviews of movies, TV, books, games, and music at [john0ogletree.github.io/review](https://john0ogletree.github.io/review).
 
 ## In plain words
 
@@ -30,7 +30,7 @@ The site has no accounts, no cookies, and no tracking.
 ## What this site is
 
 The site is made of plain files: `index.html` (the review list), `review.html` (one review), `r/<slug>/index.html` (the review's own page, for each review that has its own link preview), `best.html` (the Best of page), `feed.xml` (the RSS feed), `reviews.js` (the review data), `app.js` (the page logic), `sw.js`, `manifest.webmanifest`, `404.html`, `sitemap.xml`, and `robots.txt`.
-Its styles come from [css.jao.life/kernel.css](https://css.jao.life/kernel.css) and [css.jao.life/review.css](https://css.jao.life/review.css). The Reviews page rules are in `review.css`.
+Its styles come from [john0ogletree.github.io/css/kernel.css](https://john0ogletree.github.io/css/kernel.css) and [john0ogletree.github.io/css/review.css](https://john0ogletree.github.io/css/review.css). The Reviews page rules are in `review.css`.
 There is no build step, no framework, and no `package.json`.
 
 ## How to browse
@@ -54,7 +54,7 @@ Open `reviews.js` and add one review entry (a group of fields inside curly brace
 | `creator` | Director, showrunner, author, studio, or artist. |
 | `rating` | A number from 0 to 5 (one decimal is fine), or `null` for no rating. |
 | `summary` | One or two short lines for the card, the top of the review, and the search. |
-| `cover` | Optional cover art for the review. It must start with `https://media.jao.life/`. |
+| `cover` | Optional cover art for the review. It must start with `https://john0ogletree.github.io/media/`. |
 | `body` | A list of text lines: paragraphs, section headings that start with `## `, and bullet lines that start with `- `. |
 | `link` | Optional page about the work. It must start with `https://`. |
 | `spoiler` | Optional `true` to hide the body behind a **Show review** button. |
@@ -99,13 +99,13 @@ A review with `spoiler: true` hides its body behind a **Show review** button.
 Each review page also has a Review block of structured data for search engines. This is a small block that helps search engines understand the page.
 
 Every page shows a work-in-progress notice: a box under the title (under the back link on a review page) and a line in the footer.
-The footer has an About this site note, the updated date, a **Share this page** button, **Small / Medium / Large** text size buttons, links to `jao.life`, All reviews, Best of, the RSS feed, Updates, and the privacy policy, and the **Auto / Light / Dark** theme switch from `js.jao.life/site.js?v=1`.
-The banner comes from `banner.jao.life`. The tip dialog comes from `tip.jao.life` and loads only when you tap the tip card.
+The footer has an About this site note, the updated date, a **Share this page** button, **Small / Medium / Large** text size buttons, links to `jao.life`, All reviews, Best of, the RSS feed, Updates, and the privacy policy, and the **Auto / Light / Dark** theme switch from `john0ogletree.github.io/js/site.js?v=1`.
+The banner comes from `john0ogletree.github.io/banner`. The tip dialog comes from `john0ogletree.github.io/Tip` and loads only when you tap the tip card.
 
 A service worker keeps the pages, the review list, the Best of page, the RSS feed, the page script, the shared style sheets, and the shared helper script for offline use in the saved copy `review-page-v20`.
 It also clears the banner's saved hide choice, so the strip shows again on each visit. Change the saved copy name when a change must not stay in an old copy.
 
-The tab icon and home-screen icons are in the `icon` repo at `icon.jao.life/review/`. The share card is in the `media` repo at `media.jao.life/review/`.
+The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/review/`. The share card is in the `media` repo at `john0ogletree.github.io/media/review/`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 
 ## Screen sizes
@@ -123,9 +123,8 @@ In print, the banner, tip card, buttons, and navigation are hidden, leaving the 
 - `feed.xml` — the RSS feed of reviews. Update it when you add a review.
 - `reviews.js` — the review data. Add reviews here.
 - `app.js` — builds the list, filters, sort, Best of page, single review view, text size, listen, copy, share image, progress bar, tip dock, and starting the offline helper.
-- `sw.js` — keeps the pages, data, and shared files for offline use. The saved copy is named `review-page-v23`. Change that name when a change must not stay in an old copy.
+- `sw.js` — keeps the pages, data, and shared files for offline use. The saved copy is named `review-page-v24`. Change that name when a change must not stay in an old copy.
 - `sitemap.xml` — the list of pages for search engines.
 - `robots.txt` — lets search engines read the site and points at the sitemap.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
 - `404.html` — the shared not-found page.
-- `CNAME` — the file that holds the site's web address for GitHub Pages.

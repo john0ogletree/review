@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://review.jao.life/sitemap.xml
+Sitemap: https://john0ogletree.github.io/review/sitemap.xml

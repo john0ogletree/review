@@ -26,7 +26,7 @@
 
   function coverUrl(value) {
     var url = String(value || '').trim();
-    return url.indexOf('https://media.jao.life/') === 0 ? url : '';
+    return url.indexOf('https://john0ogletree.github.io/media/') === 0 ? url : '';
   }
 
   var raw = Array.isArray(window.JAO_REVIEWS) ? window.JAO_REVIEWS : [];
@@ -119,12 +119,12 @@
   var PAGE_SLUGS = Array.isArray(window.JAO_REVIEW_PAGES) ? window.JAO_REVIEW_PAGES : [];
 
   function reviewHref(review) {
-    if (PAGE_SLUGS.indexOf(review.slug) !== -1) return '/r/' + encodeURIComponent(review.slug) + '/';
-    return '/review.html?slug=' + encodeURIComponent(review.slug);
+    if (PAGE_SLUGS.indexOf(review.slug) !== -1) return '/review/r/' + encodeURIComponent(review.slug) + '/';
+    return '/review/review.html?slug=' + encodeURIComponent(review.slug);
   }
 
   function reviewCanonical(review) {
-    return 'https://review.jao.life' + reviewHref(review);
+    return 'https://john0ogletree.github.io' + reviewHref(review);
   }
 
   function readingMinutes(review) {
@@ -453,7 +453,7 @@
       url: canonical,
       name: review.title + ' review',
       description: summary,
-      author: { '@type': 'Person', name: 'John Ogletree', url: 'https://jao.life/' },
+      author: { '@type': 'Person', name: 'John Ogletree', url: 'https://john0ogletree.github.io/Link-in-bio/' },
       itemReviewed: { '@type': TYPES[review.kind] || 'CreativeWork', name: review.title }
     };
     if (review.rating !== null) {
@@ -1083,7 +1083,7 @@
       asked = true;
       card.removeEventListener('click', ask);
       var script = document.createElement('script');
-      script.src = 'https://tip.jao.life/tip.embed.js';
+      script.src = 'https://john0ogletree.github.io/Tip/tip.embed.js';
       script.setAttribute('data-tip-auto', 'false');
       script.onload = function () {
         if (window.TipEmbed) window.TipEmbed.open();
@@ -1109,7 +1109,7 @@
 
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('/sw.js').catch(function () {});
+      navigator.serviceWorker.register('/review/sw.js').catch(function () {});
     });
   }
 })();
