@@ -30,7 +30,7 @@ The site has no accounts, no cookies, and no tracking.
 ## What this site is
 
 The site is made of plain files: `index.html` (the review list), `review.html` (one review), `r/<slug>/index.html` (the review's own page, for each review that has its own link preview), `best.html` (the Best of page), `feed.xml` (the RSS feed), `reviews.js` (the review data), `app.js` (the page logic), `sw.js`, `manifest.webmanifest`, `404.html`, `sitemap.xml`, and `robots.txt`.
-Its styles come from the shared style sheet at [css.jao.life](https://css.jao.life), with the Reviews page rules in `.page-review`.
+Its styles come from [css.jao.life/kernel.css](https://css.jao.life/kernel.css) and [css.jao.life/review.css](https://css.jao.life/review.css). The Reviews page rules are in `review.css`.
 There is no build step, no framework, and no `package.json`.
 
 ## How to browse
@@ -102,7 +102,7 @@ Every page shows a work-in-progress notice: a box under the title (under the bac
 The footer has an About this site note, the updated date, a **Share this page** button, **Small / Medium / Large** text size buttons, links to `jao.life`, All reviews, Best of, the RSS feed, Updates, and the privacy policy, and the **Auto / Light / Dark** theme switch from `js.jao.life/site.js?v=1`.
 The banner comes from `banner.jao.life`. The tip dialog comes from `tip.jao.life` and loads only when you tap the tip card.
 
-A service worker keeps the pages, the review list, the Best of page, the RSS feed, the page script, the shared style sheet, and the shared helper script for offline use in the saved copy `review-page-v20`.
+A service worker keeps the pages, the review list, the Best of page, the RSS feed, the page script, the shared style sheets, and the shared helper script for offline use in the saved copy `review-page-v20`.
 It also clears the banner's saved hide choice, so the strip shows again on each visit. Change the saved copy name when a change must not stay in an old copy.
 
 The tab icon, home-screen icons, and share card are in the `media` repo at `media.jao.life/review/`.
@@ -123,7 +123,7 @@ In print, the banner, tip card, buttons, and navigation are hidden, leaving the 
 - `feed.xml` — the RSS feed of reviews. Update it when you add a review.
 - `reviews.js` — the review data. Add reviews here.
 - `app.js` — builds the list, filters, sort, Best of page, single review view, text size, listen, copy, share image, progress bar, tip dock, and starting the offline helper.
-- `sw.js` — keeps the pages, data, and shared files for offline use. The saved copy is named `review-page-v20`. Change that name when a change must not stay in an old copy.
+- `sw.js` — keeps the pages, data, and shared files for offline use. The saved copy is named `review-page-v21`. Change that name when a change must not stay in an old copy.
 - `sitemap.xml` — the list of pages for search engines.
 - `robots.txt` — lets search engines read the site and points at the sitemap.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
