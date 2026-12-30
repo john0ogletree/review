@@ -4,6 +4,10 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 14:38 ET
+
+- Update the remaining jao.life titles, labels, description text, share titles, and feed title to use the GitHub Pages addresses, and bump the saved copy to `review-page-v25`.
+
 ### 13:51 ET
 
 - Move Reviews to `https://john0ogletree.github.io/review/`, fix the service worker and review detail links for the new folder, remove the custom domain and CNAME file, and bump the saved copy to `review-page-v24`.

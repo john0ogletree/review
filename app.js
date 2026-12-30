@@ -1,4 +1,4 @@
-// Page logic for review.jao.life: the review list, the single review view,
+// Page logic for john0ogletree.github.io/review: the review list, the single review view,
 // the best-of page, the tip dock, and the offline worker.
 (function () {
   'use strict';
@@ -206,7 +206,7 @@
     share.type = 'button';
     share.className = 'site-btn review-card-share';
     share.setAttribute('data-share', canonical);
-    share.setAttribute('data-share-title', review.title + ' — Review — jao.life');
+    share.setAttribute('data-share-title', review.title + ' — Review — john0ogletree.github.io/review');
     var shareLabel = document.createElement('span');
     shareLabel.className = 'action-label';
     shareLabel.textContent = 'Share';
@@ -680,7 +680,7 @@
 
     ctx.fillStyle = '#a4c639';
     ctx.font = '700 46px ' + sans;
-    ctx.fillText('review.jao.life', PAD, H - PAD - 170);
+    ctx.fillText('john0ogletree.github.io/review', PAD, H - PAD - 170);
     ctx.fillStyle = '#98a39b';
     ctx.font = '400 32px ' + sans;
     wrapLines(ctx, canonical, maxW).slice(0, 3).forEach(function (line, i) {
@@ -748,7 +748,7 @@
           file = new File([blob], name, { type: 'image/png' });
         } catch (error) {}
         if (canShareFiles && file) {
-          navigator.share({ files: [file], title: review.title + ' — Review — jao.life' }).catch(function () {});
+          navigator.share({ files: [file], title: review.title + ' — Review — john0ogletree.github.io/review' }).catch(function () {});
           return;
         }
         var url = URL.createObjectURL(blob);
@@ -913,7 +913,7 @@
     if (!review) {
       article.hidden = true;
       notFound.hidden = false;
-      document.title = 'Review not found — jao.life';
+      document.title = 'Review not found — john0ogletree.github.io/review';
       return;
     }
 
@@ -1002,8 +1002,8 @@
       } catch (error) {}
     }
 
-    var summary = review.summary || ('Review of ' + review.title + ' on review.jao.life.');
-    var pageTitle = review.title + ' — Review — jao.life';
+    var summary = review.summary || ('Review of ' + review.title + ' on john0ogletree.github.io/review.');
+    var pageTitle = review.title + ' — Review — john0ogletree.github.io/review';
     var canonical = reviewCanonical(review);
     var shareBtn = document.getElementById('reviewShare');
     if (shareBtn) {
