@@ -4,6 +4,10 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 16:31 ET
+
+- Move the share card and review covers into single-file repos, allow cover art from repos under john0ogletree.github.io, update links, and bump the page cache to `review-page-v26`.
+
 ### 15:00 ET
 
 - Update the remaining jao.life code comments to use the GitHub Pages addresses.

@@ -5,7 +5,7 @@
 // rating: a number from 0 to 5 (one decimal is fine), or null for no rating
 // body:   a list of strings: paragraphs, headings that start with "## ",
 //         and bullet lines that start with "- "
-// cover:   optional cover art URL; must start with "https://john0ogletree.github.io/media/"
+// cover:   optional cover art URL; must start with "https://john0ogletree.github.io/"
 // link:    optional page about the work; leave it out if there is none
 // spoiler: optional true to hide the body behind a Show review button
 // scores:  optional list of part scores, each { name: "Story", value: 4.5 }
@@ -22,7 +22,7 @@
 //   creator: "Director Name",
 //   rating: 4,
 //   summary: "One or two short lines for the card and the top of the review.",
-//   cover: "https://john0ogletree.github.io/media/review/covers/example.jpg",
+//   cover: "https://john0ogletree.github.io/review-example/example.jpg",
 //   body: [
 //     "First paragraph.",
 //     "## A section heading",
@@ -43,7 +43,7 @@ window.JAO_REVIEWS = [
     creator: "Anthony and Joe Russo",
     rating: 1.3,
     summary: "How to Dismantle a Legacy in Real Time",
-    cover: "https://john0ogletree.github.io/media/review/covers/avengers-doomsday.jpg",
+    cover: "https://john0ogletree.github.io/review-avengers-doomsday/avengers-doomsday.jpg",
     scores: [
       { name: "Story", value: 0.8 },
       { name: "Characters", value: 1.5 },
@@ -88,7 +88,7 @@ window.JAO_REVIEWS = [
     creator: "David Angell, Peter Casey and David Lee",
     rating: 4.8,
     summary: "The Golden Standard of the Sophisticated Farce",
-    cover: "https://john0ogletree.github.io/media/review/covers/frasier.jpg",
+    cover: "https://john0ogletree.github.io/review-frasier/frasier.jpg",
     scores: [
       { name: "Writing", value: 5 },
       { name: "Cast", value: 5 },

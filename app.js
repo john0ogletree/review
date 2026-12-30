@@ -26,7 +26,7 @@
 
   function coverUrl(value) {
     var url = String(value || '').trim();
-    return url.indexOf('https://john0ogletree.github.io/media/') === 0 ? url : '';
+    return url.indexOf('https://john0ogletree.github.io/') === 0 ? url : '';
   }
 
   var raw = Array.isArray(window.JAO_REVIEWS) ? window.JAO_REVIEWS : [];

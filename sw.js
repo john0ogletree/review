@@ -2,7 +2,7 @@
 // so the site opens with no network. The network answers first when there is
 // one, and a changed file shows on the next visit.
 
-const CACHE = 'review-page-v25';
+const CACHE = 'review-page-v26';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const PAGE_CSS = 'https://john0ogletree.github.io/css/review.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';
