@@ -106,7 +106,7 @@
     mark.textContent = stars(rating);
     el.appendChild(mark);
     var num = document.createElement('span');
-    num.className = 'color-var-text-secondary fs-12px ls-0 print:color-000000';
+    num.className = 'review-rating-num';
     num.setAttribute('aria-hidden', 'true');
     num.textContent = ' ' + rating + ' / 5';
     el.appendChild(num);
@@ -138,15 +138,15 @@
     var href = reviewHref(review);
     var canonical = reviewCanonical(review);
     var card = document.createElement('article');
-    card.className = 'display-flex flex-dir-column gap-6px-rv min-w-0 p-clamp-12px-2-4vw-16px border-1px-solid-var-border rounded-14px-rv bg-var-surface color-var-text-primary decoration-none shadow-var-card-shadow transition-border-color-0-16s-ease-background-color-0-16s-ease-box-shadow-0-16s-ease-transform-0-16s-ease hover-bc-var-border-hover hover-bg-var-surface-hover hover-shadow-var-card-shadow-hover hover-transform-translatey-1px-rv active-transform-translatey-0 focus-visible-outline-3px-solid-var-accent focus-visible-outline-offset-3px motion-reduce:transition-none motion-reduce:hover-transform-none-rv print:p-0-rv print:transition-none';
+    card.className = 'review-card';
 
     var link = document.createElement('a');
-    link.className = 'display-flex flex-dir-column gap-6px-rv min-w-0 color-inherit-rv decoration-none focus-visible-outline-3px-solid-var-accent focus-visible-outline-offset-3px focus-visible-rounded-8px';
+    link.className = 'review-card-link';
     link.href = href;
 
     if (review.cover) {
       var cover = document.createElement('img');
-      cover.className = 'display-block w-100 h-auto-rv aspect-16-9 rounded-10px-rv bg-var-surface-hover object-cover';
+      cover.className = 'review-card-cover';
       cover.src = review.cover;
       cover.alt = 'Cover art for ' + review.title;
       cover.width = 1200;
@@ -160,29 +160,28 @@
     }
 
     var top = document.createElement('div');
-    top.className = 'display-flex flex-wrap-wrap items-center-rv gap-6px-10px';
+    top.className = 'review-card-top';
     var badge = document.createElement('span');
-    badge.className = 'display-inline-flex items-center-rv min-h-24px p-2px-8px border-1px-solid-var-badge-border-rv rounded-999px bg-var-badge-bg color-var-badge-text fs-12px fw-700 ls-0-05em lh-1-2 text-transform-uppercase';
+    badge.className = 'review-badge';
     badge.textContent = KIND[review.kind].one;
     top.appendChild(badge);
     link.appendChild(top);
 
     var title = document.createElement('h2');
-    title.className = 'wrap-anywhere fs-max-17px-calc-14-5px-0-5vw fw-700 ls-neg-0-01em lh-1-25 fs-max-16px-calc-13-5px-0-45vw fs-max-19px-calc-16px-0-55vw print:color-000000';
     title.textContent = review.title;
     link.appendChild(title);
 
     var meta = metaText(review);
     if (meta) {
       var metaLine = document.createElement('p');
-      metaLine.className = 'color-var-text-secondary fs-max-12px-calc-11-2px-0-18vw lh-1-35 wrap-anywhere print:color-000000 print:m-0-rv';
+      metaLine.className = 'review-meta';
       metaLine.textContent = meta;
       link.appendChild(metaLine);
     }
 
     if (review.summary) {
       var summary = document.createElement('p');
-      summary.className = 'color-var-text-secondary lh-1-5 wrap-anywhere print:color-000000';
+      summary.className = 'review-summary';
       summary.textContent = review.summary;
       link.appendChild(summary);
     }
@@ -190,26 +189,26 @@
     card.appendChild(link);
 
     var foot = document.createElement('div');
-    foot.className = 'display-flex flex-wrap-wrap items-center-rv justify-space-between-rv gap-6px-12px mt-2px';
+    foot.className = 'review-card-foot';
     if (review.rating !== null) {
       var rating = document.createElement('span');
-      rating.className = 'display-inline-flex items-center-rv gap-2px color-var-accent fs-14px ls-0-06em lh-1-2 whitespace-nowrap-rv print:color-000000';
+      rating.className = 'review-rating';
       fillRating(rating, review.rating);
       foot.appendChild(rating);
     }
     var more = document.createElement('a');
-    more.className = 'ml-auto color-var-accent fs-max-12px-calc-11-2px-0-18vw fw-700 whitespace-nowrap-rv decoration-none';
+    more.className = 'review-more';
     more.href = href;
     more.textContent = 'Read review →';
     foot.appendChild(more);
 
     var share = document.createElement('button');
     share.type = 'button';
-    share.className = 'inline-flex items-center justify-center gap-6px min-h-44px min-w-44px px-14px py-0 border-1px-solid-hairline rounded-10px bg-panel-soft text-primary-soft font-inherit text-max-12px-calc-11-4px-0-14vw leading-1-2 text-center no-underline cursor-pointer transition-border-bg-color-0-15s-ease hover-border-accent-soft active-transform-scale-0-98 data-copied-true-border-accent-soft data-shared-true-border-accent-soft focus-visible-outline-accent-2 motion-reduce:transition-none-2 motion-reduce:active-transform-none';
+    share.className = 'site-btn review-card-share';
     share.setAttribute('data-share', canonical);
     share.setAttribute('data-share-title', review.title + ' — Review — jao.life');
     var shareLabel = document.createElement('span');
-    shareLabel.setAttribute('data-action-label', '');
+    shareLabel.className = 'action-label';
     shareLabel.textContent = 'Share';
     share.appendChild(shareLabel);
     foot.appendChild(share);
@@ -251,7 +250,6 @@
   function initIndex() {
     var tools = document.getElementById('reviewTools');
     var search = document.getElementById('reviewSearch');
-    var searchKey = search && search.nextElementSibling && search.nextElementSibling.tagName === 'SPAN' ? search.nextElementSibling : null;
     var filters = document.getElementById('reviewFilters');
     var sortBox = document.getElementById('reviewSort');
     var ratingBox = document.getElementById('reviewRatingFilter');
@@ -277,15 +275,6 @@
     tools.hidden = false;
     empty.hidden = true;
     search.setAttribute('aria-keyshortcuts', '/');
-    if (searchKey) {
-      var syncKey = function () {
-        searchKey.hidden = !!(document.activeElement === search || search.value);
-      };
-      search.addEventListener('focus', syncKey);
-      search.addEventListener('blur', syncKey);
-      search.addEventListener('input', syncKey);
-      syncKey();
-    }
 
     var state = { kind: 'all', query: '', sort: 'title', minRating: 0 };
     var used = KINDS.filter(function (kind) {
@@ -295,8 +284,7 @@
     function addChip(box, value, label, pressed, onPick) {
       var chip = document.createElement('button');
       chip.type = 'button';
-      chip.className = 'inline-flex items-center justify-center gap-6px min-h-44px min-w-44px px-14px py-0 border-1px-solid-hairline rounded-10px bg-panel-soft text-primary-soft font-inherit text-max-12px-calc-11-4px-0-14vw leading-1-2 text-center no-underline cursor-pointer transition-border-bg-color-0-15s-ease hover-border-accent-soft active-transform-scale-0-98 data-copied-true-border-accent-soft data-shared-true-border-accent-soft focus-visible-outline-accent-2 motion-reduce:transition-none-2 motion-reduce:active-transform-none aria-pressed-true-border-accent-soft aria-pressed-true-bg-accent-soft aria-pressed-true-font-semibold';
-      chip.setAttribute('data-filter-chip', '');
+      chip.className = 'filter-chip';
       chip.setAttribute('data-value', value);
       chip.setAttribute('aria-pressed', pressed ? 'true' : 'false');
       chip.textContent = label;
@@ -329,7 +317,7 @@
     });
 
     function markPressed(box) {
-      var chips = box.querySelectorAll('[data-filter-chip]');
+      var chips = box.querySelectorAll('.filter-chip');
       Array.prototype.forEach.call(chips, function (chip) {
         var value = chip.getAttribute('data-value');
         var on = box === filters ? value === state.kind
@@ -434,13 +422,13 @@
 
     groups.forEach(function (group) {
       var section = document.createElement('section');
-      section.className = 'display-block m-0-0-14px last-child-mb-0';
+      section.className = 'review-best-group';
       var heading = document.createElement('h2');
-      heading.className = 'grid-col-1-1 m-8px-0-0 color-var-text-secondary fs-max-12px-calc-11-4px-0-14vw fw-700 ls-0-06em lh-1-3 text-transform-uppercase print:color-000000 display-block m-0-0-8px';
+      heading.className = 'review-month';
       heading.textContent = KIND[group.kind[0]].label;
       section.appendChild(heading);
       var grid = document.createElement('div');
-      grid.className = 'display-grid grid-cols-1fr gap-10px-rv';
+      grid.className = 'review-list';
       grid.appendChild(makeCard(group.top));
       section.appendChild(grid);
       list.appendChild(section);
@@ -524,14 +512,14 @@
       btn.hidden = true;
       return;
     }
-    var label = btn.querySelector('[data-action-label]');
+    var label = btn.querySelector('.action-label');
     var speaking = false;
     var current = null;
     var segments = [];
 
     function clearHighlight() {
       if (current) {
-        current.classList.remove('outline-2px-solid-var-accent','outline-offset-4px','rounded-6px-rv');
+        current.classList.remove('review-reading');
         current = null;
       }
     }
@@ -561,7 +549,7 @@
       clearHighlight();
       if (hit.el) {
         current = hit.el;
-        current.classList.add('outline-2px-solid-var-accent','outline-offset-4px','rounded-6px-rv');
+        current.classList.add('review-reading');
         if (current.scrollIntoView) {
           var rect = current.getBoundingClientRect();
           if (rect.top < 0 || rect.bottom > window.innerHeight) {
@@ -722,7 +710,7 @@
   function initShareImage(review, canonical) {
     var btn = document.getElementById('reviewShareImage');
     if (!btn) return;
-    var label = btn.querySelector('[data-action-label]');
+    var label = btn.querySelector('.action-label');
     var testFile = null;
     try {
       testFile = new File(['x'], 'test.png', { type: 'image/png' });
@@ -892,16 +880,15 @@
     }
     review.scores.forEach(function (score) {
       var item = document.createElement('li');
-      item.className = 'display-flex flex-wrap-wrap items-baseline gap-4px-10px';
       var name = document.createElement('span');
-      name.className = 'color-var-text-primary fs-max-14px-calc-12-5px-0-3vw print:color-000000';
+      name.className = 'review-score-name';
       name.textContent = score.name;
       var marks = document.createElement('span');
-      marks.className = 'color-var-accent ls-0-06em';
+      marks.className = 'review-score-stars';
       marks.setAttribute('aria-hidden', 'true');
       marks.textContent = stars(score.value);
       var num = document.createElement('span');
-      num.className = 'color-var-text-secondary fs-12px print:color-000000';
+      num.className = 'review-score-num';
       num.textContent = score.value.toFixed(1) + ' / 5';
       item.appendChild(name);
       item.appendChild(marks);
@@ -979,22 +966,18 @@
     parseBody(review.body).forEach(function (block) {
       if (block.type === 'heading') {
         var heading = document.createElement('h2');
-        heading.className = 'm-1-6em-0-0-6em color-var-text-primary fs-max-19px-calc-15-5px-0-65vw fw-700 ls-neg-0-01em lh-1-25 wrap-anywhere first-child-mt-0 print:color-000000 fs-max-22px-calc-18px-0-7vw';
         heading.textContent = block.text;
         body.appendChild(heading);
       } else if (block.type === 'list') {
         var list = document.createElement('ul');
-        list.className = 'm-0-0-1em pl-1-25em last-child-mb-0';
         block.items.forEach(function (item) {
           var li = document.createElement('li');
-          li.className = 'm-0-0-0-55em color-var-text-primary fs-max-15px-calc-13px-0-4vw lh-1-68 wrap-anywhere last-child-mb-0 print:color-000000 fs-max-13px-calc-11-5px-0-35vw fs-max-18px-calc-16px-0-45vw';
           li.textContent = item;
           list.appendChild(li);
         });
         body.appendChild(list);
       } else {
         var p = document.createElement('p');
-        p.className = 'm-0-0-1em color-var-text-primary fs-max-15px-calc-13px-0-4vw lh-1-68 wrap-anywhere last-child-mb-0 print:color-000000 fs-max-13px-calc-11-5px-0-35vw fs-max-18px-calc-16px-0-45vw';
         p.textContent = block.text;
         body.appendChild(p);
       }
@@ -1049,7 +1032,7 @@
         if (scoresSection) scoresSection.hidden = !(open && hasScores);
         linkRow.hidden = !(open && hasLink);
         spoilerBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        var spoilerLabel = spoilerBtn.querySelector('[data-action-label]');
+        var spoilerLabel = spoilerBtn.querySelector('.action-label');
         if (spoilerLabel) spoilerLabel.textContent = open ? 'Hide review' : 'Show review';
       });
     }
@@ -1075,7 +1058,7 @@
 
   // The dock floats over the page, so the page keeps room for it at the end.
   function initDock() {
-    var dock = document.querySelector('[data-banner]');
+    var dock = document.querySelector('.dock');
     if (!dock) return;
     var GAP = 24;
 
