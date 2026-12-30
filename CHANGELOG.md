@@ -4,6 +4,9 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 12:47 ET
+
+- Load icons from `icon.jao.life`, allow `icon.jao.life` in the content security policy image list, and bump the saved copy to `review-page-v23`.
 ### 12:18 ET
 
 - Replace utility classes on the review pages with semantic component names, including the tip dock markup, and bump the saved copy to `review-page-v22`.
