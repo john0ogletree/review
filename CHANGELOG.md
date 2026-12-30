@@ -4,6 +4,10 @@ Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 15:00 ET
+
+- Update the remaining jao.life code comments to use the GitHub Pages addresses.
+
 ### 14:38 ET
 
 - Update the remaining jao.life titles, labels, description text, share titles, and feed title to use the GitHub Pages addresses, and bump the saved copy to `review-page-v25`.

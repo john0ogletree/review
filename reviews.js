@@ -1,4 +1,4 @@
-// All reviews on review.jao.life live in this list.
+// All reviews on john0ogletree.github.io/review live in this list.
 // Add a new review as an object in the list below, then commit and push.
 //
 // kind:   movie, tv, book, game, music or other
