@@ -2,6 +2,12 @@
 
 Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-31
+
+### 15:17 ET
+
+- Make the Reviews page and review articles fill the screen width by dropping the 720 px and 700 px width caps in `review.css`, update the README, and bump the cache to `review-page-v27`.
+
 ## 2026-12-30
 
 ### 16:31 ET
