@@ -2,6 +2,12 @@
 
 Notable changes to review.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2027-01-01
+
+### 00:50 ET
+
+- Remove Chime from the tip card text on the review list, the single review page, the Best of page, and both review articles. Bump the cache to `review-page-v28`.
+
 ## 2026-12-31
 
 ### 15:17 ET

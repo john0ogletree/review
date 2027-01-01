@@ -102,7 +102,7 @@ Every page shows a work-in-progress notice: a box under the title (under the bac
 The footer has an About this site note, the updated date, a **Share this page** button, **Small / Medium / Large** text size buttons, links to `john0ogletree.github.io/Link-in-bio`, All reviews, Best of, the RSS feed, Updates, and the privacy policy, and the **Auto / Light / Dark** theme switch from `john0ogletree.github.io/js/site.js?v=1`.
 The banner comes from `john0ogletree.github.io/banner`. The tip dialog comes from `john0ogletree.github.io/Tip` and loads only when you tap the tip card.
 
-A service worker keeps the pages, the review list, the Best of page, the RSS feed, the page script, the shared style sheets, and the shared helper script for offline use in the saved copy `review-page-v27`.
+A service worker keeps the pages, the review list, the Best of page, the RSS feed, the page script, the shared style sheets, and the shared helper script for offline use in the saved copy `review-page-v28`.
 It also clears the banner's saved hide choice, so the strip shows again on each visit. Change the saved copy name when a change must not stay in an old copy.
 
 The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/review/`. The share card is in the `review-og` repo at `john0ogletree.github.io/review-og/og.png`.
@@ -123,7 +123,7 @@ In print, the banner, tip card, buttons, and navigation are hidden, leaving the 
 - `feed.xml` — the RSS feed of reviews. Update it when you add a review.
 - `reviews.js` — the review data. Add reviews here.
 - `app.js` — builds the list, filters, sort, Best of page, single review view, text size, listen, copy, share image, progress bar, tip dock, and starting the offline helper.
-- `sw.js` — keeps the pages, data, and shared files for offline use. The saved copy is named `review-page-v27`. Change that name when a change must not stay in an old copy.
+- `sw.js` — keeps the pages, data, and shared files for offline use. The saved copy is named `review-page-v28`. Change that name when a change must not stay in an old copy.
 - `sitemap.xml` — the list of pages for search engines.
 - `robots.txt` — lets search engines read the site and points at the sitemap.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
